@@ -1,0 +1,5809 @@
+{
+ "count": 124,
+ "items": [
+  {
+   "id": "26-tahoe-beach-dawn",
+   "file": "26-Tahoe-Beach-Dawn.png",
+   "title": "Tahoe Beach Dawn",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "26",
+    "label": "26",
+    "name": "Tahoe"
+   },
+   "year": 2025,
+   "category": "nature",
+   "appearance": "light",
+   "tone": "light",
+   "toneSource": "name",
+   "width": 6016,
+   "height": 3384,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "6K",
+   "format": "PNG",
+   "bytes": 19632312,
+   "dynamic": false,
+   "color": "#8a828c",
+   "previews": [
+    {
+     "src": "previews/26-tahoe-beach-dawn-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/26-tahoe-beach-dawn-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/26-tahoe-beach-dawn-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/26-tahoe-beach-dawn-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 0
+  },
+  {
+   "id": "26-tahoe-beach-day",
+   "file": "26-Tahoe-Beach-Day.png",
+   "title": "Tahoe Beach Day",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "26",
+    "label": "26",
+    "name": "Tahoe"
+   },
+   "year": 2025,
+   "category": "nature",
+   "appearance": "light",
+   "tone": "light",
+   "toneSource": "name",
+   "width": 6016,
+   "height": 3384,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "6K",
+   "format": "PNG",
+   "bytes": 24776744,
+   "dynamic": false,
+   "color": "#4e8da3",
+   "previews": [
+    {
+     "src": "previews/26-tahoe-beach-day-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/26-tahoe-beach-day-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/26-tahoe-beach-day-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/26-tahoe-beach-day-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 1
+  },
+  {
+   "id": "26-tahoe-beach-dusk",
+   "file": "26-Tahoe-Beach-Dusk.png",
+   "title": "Tahoe Beach Dusk",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "26",
+    "label": "26",
+    "name": "Tahoe"
+   },
+   "year": 2025,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 6016,
+   "height": 3384,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "6K",
+   "format": "PNG",
+   "bytes": 21663793,
+   "dynamic": false,
+   "color": "#405978",
+   "previews": [
+    {
+     "src": "previews/26-tahoe-beach-dusk-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/26-tahoe-beach-dusk-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/26-tahoe-beach-dusk-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/26-tahoe-beach-dusk-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 2
+  },
+  {
+   "id": "26-tahoe-beach-night",
+   "file": "26-Tahoe-Beach-Night.png",
+   "title": "Tahoe Beach Night",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "26",
+    "label": "26",
+    "name": "Tahoe"
+   },
+   "year": 2025,
+   "category": "nature",
+   "appearance": "dark",
+   "tone": "dark",
+   "toneSource": "name",
+   "width": 6016,
+   "height": 3384,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "6K",
+   "format": "PNG",
+   "bytes": 15529115,
+   "dynamic": false,
+   "color": "#0d1112",
+   "previews": [
+    {
+     "src": "previews/26-tahoe-beach-night-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/26-tahoe-beach-night-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/26-tahoe-beach-night-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/26-tahoe-beach-night-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 3
+  },
+  {
+   "id": "26-tahoe-dark-6k",
+   "file": "26-Tahoe-Dark-6K.png",
+   "title": "Tahoe Dark",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "26",
+    "label": "26",
+    "name": "Tahoe"
+   },
+   "year": 2025,
+   "category": "abstract",
+   "appearance": "dark",
+   "tone": "dark",
+   "toneSource": "name",
+   "width": 6016,
+   "height": 6016,
+   "aspect": 1.0,
+   "aspectLabel": "1:1",
+   "resolution": "6K",
+   "format": "PNG",
+   "bytes": 52274237,
+   "dynamic": false,
+   "color": "#1c2676",
+   "previews": [
+    {
+     "src": "previews/26-tahoe-dark-6k-480.webp",
+     "width": 480,
+     "height": 480
+    },
+    {
+     "src": "previews/26-tahoe-dark-6k-960.webp",
+     "width": 960,
+     "height": 960
+    },
+    {
+     "src": "previews/26-tahoe-dark-6k-1600.webp",
+     "width": 1600,
+     "height": 1600
+    },
+    {
+     "src": "previews/26-tahoe-dark-6k-2560.webp",
+     "width": 2560,
+     "height": 2560
+    }
+   ],
+   "order": 4
+  },
+  {
+   "id": "26-tahoe-light-6k",
+   "file": "26-Tahoe-Light-6K.png",
+   "title": "Tahoe Light",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "26",
+    "label": "26",
+    "name": "Tahoe"
+   },
+   "year": 2025,
+   "category": "abstract",
+   "appearance": "light",
+   "tone": "light",
+   "toneSource": "name",
+   "width": 6016,
+   "height": 6016,
+   "aspect": 1.0,
+   "aspectLabel": "1:1",
+   "resolution": "6K",
+   "format": "PNG",
+   "bytes": 53396498,
+   "dynamic": false,
+   "color": "#507bb1",
+   "previews": [
+    {
+     "src": "previews/26-tahoe-light-6k-480.webp",
+     "width": 480,
+     "height": 480
+    },
+    {
+     "src": "previews/26-tahoe-light-6k-960.webp",
+     "width": 960,
+     "height": 960
+    },
+    {
+     "src": "previews/26-tahoe-light-6k-1600.webp",
+     "width": 1600,
+     "height": 1600
+    },
+    {
+     "src": "previews/26-tahoe-light-6k-2560.webp",
+     "width": 2560,
+     "height": 2560
+    }
+   ],
+   "order": 5
+  },
+  {
+   "id": "15-sequoia-dark-6k",
+   "file": "15-Sequoia-Dark-6K.jpg",
+   "title": "Sequoia Dark",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "15",
+    "label": "15",
+    "name": "Sequoia"
+   },
+   "year": 2024,
+   "category": "abstract",
+   "appearance": "dark",
+   "tone": "dark",
+   "toneSource": "name",
+   "width": 6016,
+   "height": 6016,
+   "aspect": 1.0,
+   "aspectLabel": "1:1",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 8138402,
+   "dynamic": false,
+   "color": "#2f5cad",
+   "previews": [
+    {
+     "src": "previews/15-sequoia-dark-6k-480.webp",
+     "width": 480,
+     "height": 480
+    },
+    {
+     "src": "previews/15-sequoia-dark-6k-960.webp",
+     "width": 960,
+     "height": 960
+    },
+    {
+     "src": "previews/15-sequoia-dark-6k-1600.webp",
+     "width": 1600,
+     "height": 1600
+    },
+    {
+     "src": "previews/15-sequoia-dark-6k-2560.webp",
+     "width": 2560,
+     "height": 2560
+    }
+   ],
+   "order": 6
+  },
+  {
+   "id": "15-sequoia-light-6k",
+   "file": "15-Sequoia-Light-6K.jpg",
+   "title": "Sequoia Light",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "15",
+    "label": "15",
+    "name": "Sequoia"
+   },
+   "year": 2024,
+   "category": "abstract",
+   "appearance": "light",
+   "tone": "light",
+   "toneSource": "name",
+   "width": 6016,
+   "height": 6016,
+   "aspect": 1.0,
+   "aspectLabel": "1:1",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 873980,
+   "dynamic": false,
+   "color": "#767195",
+   "previews": [
+    {
+     "src": "previews/15-sequoia-light-6k-480.webp",
+     "width": 480,
+     "height": 480
+    },
+    {
+     "src": "previews/15-sequoia-light-6k-960.webp",
+     "width": 960,
+     "height": 960
+    },
+    {
+     "src": "previews/15-sequoia-light-6k-1600.webp",
+     "width": 1600,
+     "height": 1600
+    },
+    {
+     "src": "previews/15-sequoia-light-6k-2560.webp",
+     "width": 2560,
+     "height": 2560
+    }
+   ],
+   "order": 7
+  },
+  {
+   "id": "15-sequoia-sunrise",
+   "file": "15-Sequoia-Sunrise.png",
+   "title": "Sequoia Sunrise",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "15",
+    "label": "15",
+    "name": "Sequoia"
+   },
+   "year": 2024,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 3840,
+   "height": 2160,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "4K",
+   "format": "PNG",
+   "bytes": 13535559,
+   "dynamic": false,
+   "color": "#333223",
+   "previews": [
+    {
+     "src": "previews/15-sequoia-sunrise-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/15-sequoia-sunrise-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/15-sequoia-sunrise-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/15-sequoia-sunrise-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 8
+  },
+  {
+   "id": "14-sonoma-dark",
+   "file": "14-Sonoma-Dark.jpg",
+   "title": "Sonoma Dark",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "14",
+    "label": "14",
+    "name": "Sonoma"
+   },
+   "year": 2023,
+   "category": "abstract",
+   "appearance": "dark",
+   "tone": "dark",
+   "toneSource": "name",
+   "width": 6016,
+   "height": 6016,
+   "aspect": 1.0,
+   "aspectLabel": "1:1",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 2245208,
+   "dynamic": false,
+   "color": "#39686d",
+   "previews": [
+    {
+     "src": "previews/14-sonoma-dark-480.webp",
+     "width": 480,
+     "height": 480
+    },
+    {
+     "src": "previews/14-sonoma-dark-960.webp",
+     "width": 960,
+     "height": 960
+    },
+    {
+     "src": "previews/14-sonoma-dark-1600.webp",
+     "width": 1600,
+     "height": 1600
+    },
+    {
+     "src": "previews/14-sonoma-dark-2560.webp",
+     "width": 2560,
+     "height": 2560
+    }
+   ],
+   "order": 9
+  },
+  {
+   "id": "14-sonoma-horizon",
+   "file": "14-Sonoma-Horizon.png",
+   "title": "Sonoma Horizon",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "14",
+    "label": "14",
+    "name": "Sonoma"
+   },
+   "year": 2023,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 3840,
+   "height": 2160,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "4K",
+   "format": "PNG",
+   "bytes": 10985152,
+   "dynamic": false,
+   "color": "#4b4937",
+   "previews": [
+    {
+     "src": "previews/14-sonoma-horizon-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/14-sonoma-horizon-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/14-sonoma-horizon-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/14-sonoma-horizon-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 10
+  },
+  {
+   "id": "14-sonoma-light",
+   "file": "14-Sonoma-Light.jpg",
+   "title": "Sonoma Light",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "14",
+    "label": "14",
+    "name": "Sonoma"
+   },
+   "year": 2023,
+   "category": "abstract",
+   "appearance": "light",
+   "tone": "light",
+   "toneSource": "name",
+   "width": 6016,
+   "height": 6016,
+   "aspect": 1.0,
+   "aspectLabel": "1:1",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 2746049,
+   "dynamic": false,
+   "color": "#869370",
+   "previews": [
+    {
+     "src": "previews/14-sonoma-light-480.webp",
+     "width": 480,
+     "height": 480
+    },
+    {
+     "src": "previews/14-sonoma-light-960.webp",
+     "width": 960,
+     "height": 960
+    },
+    {
+     "src": "previews/14-sonoma-light-1600.webp",
+     "width": 1600,
+     "height": 1600
+    },
+    {
+     "src": "previews/14-sonoma-light-2560.webp",
+     "width": 2560,
+     "height": 2560
+    }
+   ],
+   "order": 11
+  },
+  {
+   "id": "13-ventura-dark",
+   "file": "13-Ventura-Dark.jpg",
+   "title": "Ventura Dark",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "13",
+    "label": "13",
+    "name": "Ventura"
+   },
+   "year": 2022,
+   "category": "abstract",
+   "appearance": "dark",
+   "tone": "dark",
+   "toneSource": "name",
+   "width": 6016,
+   "height": 6016,
+   "aspect": 1.0,
+   "aspectLabel": "1:1",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 3732164,
+   "dynamic": false,
+   "color": "#703228",
+   "previews": [
+    {
+     "src": "previews/13-ventura-dark-480.webp",
+     "width": 480,
+     "height": 480
+    },
+    {
+     "src": "previews/13-ventura-dark-960.webp",
+     "width": 960,
+     "height": 960
+    },
+    {
+     "src": "previews/13-ventura-dark-1600.webp",
+     "width": 1600,
+     "height": 1600
+    },
+    {
+     "src": "previews/13-ventura-dark-2560.webp",
+     "width": 2560,
+     "height": 2560
+    }
+   ],
+   "order": 12
+  },
+  {
+   "id": "13-ventura-light",
+   "file": "13-Ventura-Light.jpg",
+   "title": "Ventura Light",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "13",
+    "label": "13",
+    "name": "Ventura"
+   },
+   "year": 2022,
+   "category": "abstract",
+   "appearance": "light",
+   "tone": "light",
+   "toneSource": "name",
+   "width": 6016,
+   "height": 6016,
+   "aspect": 1.0,
+   "aspectLabel": "1:1",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 5867436,
+   "dynamic": false,
+   "color": "#c29169",
+   "previews": [
+    {
+     "src": "previews/13-ventura-light-480.webp",
+     "width": 480,
+     "height": 480
+    },
+    {
+     "src": "previews/13-ventura-light-960.webp",
+     "width": 960,
+     "height": 960
+    },
+    {
+     "src": "previews/13-ventura-light-1600.webp",
+     "width": 1600,
+     "height": 1600
+    },
+    {
+     "src": "previews/13-ventura-light-2560.webp",
+     "width": 2560,
+     "height": 2560
+    }
+   ],
+   "order": 13
+  },
+  {
+   "id": "12-dark",
+   "file": "12-Dark.jpg",
+   "title": "Monterey Dark",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "12",
+    "label": "12",
+    "name": "Monterey"
+   },
+   "year": 2021,
+   "category": "abstract",
+   "appearance": "dark",
+   "tone": "dark",
+   "toneSource": "name",
+   "width": 6016,
+   "height": 6016,
+   "aspect": 1.0,
+   "aspectLabel": "1:1",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 22084750,
+   "dynamic": false,
+   "color": "#2f1073",
+   "previews": [
+    {
+     "src": "previews/12-dark-480.webp",
+     "width": 480,
+     "height": 480
+    },
+    {
+     "src": "previews/12-dark-960.webp",
+     "width": 960,
+     "height": 960
+    },
+    {
+     "src": "previews/12-dark-1600.webp",
+     "width": 1600,
+     "height": 1600
+    },
+    {
+     "src": "previews/12-dark-2560.webp",
+     "width": 2560,
+     "height": 2560
+    }
+   ],
+   "order": 14
+  },
+  {
+   "id": "12-light",
+   "file": "12-Light.jpg",
+   "title": "Monterey Light",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "12",
+    "label": "12",
+    "name": "Monterey"
+   },
+   "year": 2021,
+   "category": "abstract",
+   "appearance": "light",
+   "tone": "light",
+   "toneSource": "name",
+   "width": 6016,
+   "height": 6016,
+   "aspect": 1.0,
+   "aspectLabel": "1:1",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 17083537,
+   "dynamic": false,
+   "color": "#915db7",
+   "previews": [
+    {
+     "src": "previews/12-light-480.webp",
+     "width": 480,
+     "height": 480
+    },
+    {
+     "src": "previews/12-light-960.webp",
+     "width": 960,
+     "height": 960
+    },
+    {
+     "src": "previews/12-light-1600.webp",
+     "width": 1600,
+     "height": 1600
+    },
+    {
+     "src": "previews/12-light-2560.webp",
+     "width": 2560,
+     "height": 2560
+    }
+   ],
+   "order": 15
+  },
+  {
+   "id": "11-0-color-day",
+   "file": "11-0-Color-Day.jpg",
+   "title": "Big Sur Color Day",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "11",
+    "label": "11",
+    "name": "Big Sur"
+   },
+   "year": 2020,
+   "category": "abstract",
+   "appearance": "light",
+   "tone": "light",
+   "toneSource": "name",
+   "width": 6016,
+   "height": 6016,
+   "aspect": 1.0,
+   "aspectLabel": "1:1",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 4165658,
+   "dynamic": false,
+   "color": "#82698c",
+   "previews": [
+    {
+     "src": "previews/11-0-color-day-480.webp",
+     "width": 480,
+     "height": 480
+    },
+    {
+     "src": "previews/11-0-color-day-960.webp",
+     "width": 960,
+     "height": 960
+    },
+    {
+     "src": "previews/11-0-color-day-1600.webp",
+     "width": 1600,
+     "height": 1600
+    },
+    {
+     "src": "previews/11-0-color-day-2560.webp",
+     "width": 2560,
+     "height": 2560
+    }
+   ],
+   "order": 16
+  },
+  {
+   "id": "11-0-big-sur-color-night",
+   "file": "11-0-Big-Sur-Color-Night.jpg",
+   "title": "Big Sur Color Night",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "11",
+    "label": "11",
+    "name": "Big Sur"
+   },
+   "year": 2020,
+   "category": "abstract",
+   "appearance": "dark",
+   "tone": "dark",
+   "toneSource": "name",
+   "width": 6016,
+   "height": 6016,
+   "aspect": 1.0,
+   "aspectLabel": "1:1",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 8402997,
+   "dynamic": false,
+   "color": "#462746",
+   "previews": [
+    {
+     "src": "previews/11-0-big-sur-color-night-480.webp",
+     "width": 480,
+     "height": 480
+    },
+    {
+     "src": "previews/11-0-big-sur-color-night-960.webp",
+     "width": 960,
+     "height": 960
+    },
+    {
+     "src": "previews/11-0-big-sur-color-night-1600.webp",
+     "width": 1600,
+     "height": 1600
+    },
+    {
+     "src": "previews/11-0-big-sur-color-night-2560.webp",
+     "width": 2560,
+     "height": 2560
+    }
+   ],
+   "order": 17
+  },
+  {
+   "id": "11-0-day",
+   "file": "11-0-Day.jpg",
+   "title": "Big Sur Day",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "11",
+    "label": "11",
+    "name": "Big Sur"
+   },
+   "year": 2020,
+   "category": "nature",
+   "appearance": "light",
+   "tone": "light",
+   "toneSource": "name",
+   "width": 6016,
+   "height": 6016,
+   "aspect": 1.0,
+   "aspectLabel": "1:1",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 10891689,
+   "dynamic": false,
+   "color": "#405768",
+   "previews": [
+    {
+     "src": "previews/11-0-day-480.webp",
+     "width": 480,
+     "height": 480
+    },
+    {
+     "src": "previews/11-0-day-960.webp",
+     "width": 960,
+     "height": 960
+    },
+    {
+     "src": "previews/11-0-day-1600.webp",
+     "width": 1600,
+     "height": 1600
+    },
+    {
+     "src": "previews/11-0-day-2560.webp",
+     "width": 2560,
+     "height": 2560
+    }
+   ],
+   "order": 18
+  },
+  {
+   "id": "11-0-night",
+   "file": "11-0-Night.jpg",
+   "title": "Big Sur Night",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "11",
+    "label": "11",
+    "name": "Big Sur"
+   },
+   "year": 2020,
+   "category": "nature",
+   "appearance": "dark",
+   "tone": "dark",
+   "toneSource": "name",
+   "width": 6016,
+   "height": 6016,
+   "aspect": 1.0,
+   "aspectLabel": "1:1",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 5880579,
+   "dynamic": false,
+   "color": "#0e1c2f",
+   "previews": [
+    {
+     "src": "previews/11-0-night-480.webp",
+     "width": 480,
+     "height": 480
+    },
+    {
+     "src": "previews/11-0-night-960.webp",
+     "width": 960,
+     "height": 960
+    },
+    {
+     "src": "previews/11-0-night-1600.webp",
+     "width": 1600,
+     "height": 1600
+    },
+    {
+     "src": "previews/11-0-night-2560.webp",
+     "width": 2560,
+     "height": 2560
+    }
+   ],
+   "order": 19
+  },
+  {
+   "id": "10-15-day",
+   "file": "10-15-Day.jpg",
+   "title": "Catalina Day",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.15",
+    "label": "10.15",
+    "name": "Catalina"
+   },
+   "year": 2019,
+   "category": "nature",
+   "appearance": "light",
+   "tone": "light",
+   "toneSource": "name",
+   "width": 6016,
+   "height": 6016,
+   "aspect": 1.0,
+   "aspectLabel": "1:1",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 31740259,
+   "dynamic": false,
+   "color": "#504d61",
+   "previews": [
+    {
+     "src": "previews/10-15-day-480.webp",
+     "width": 480,
+     "height": 480
+    },
+    {
+     "src": "previews/10-15-day-960.webp",
+     "width": 960,
+     "height": 960
+    },
+    {
+     "src": "previews/10-15-day-1600.webp",
+     "width": 1600,
+     "height": 1600
+    },
+    {
+     "src": "previews/10-15-day-2560.webp",
+     "width": 2560,
+     "height": 2560
+    }
+   ],
+   "order": 20
+  },
+  {
+   "id": "10-15-night",
+   "file": "10-15-Night.jpg",
+   "title": "Catalina Night",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.15",
+    "label": "10.15",
+    "name": "Catalina"
+   },
+   "year": 2019,
+   "category": "nature",
+   "appearance": "dark",
+   "tone": "dark",
+   "toneSource": "name",
+   "width": 6016,
+   "height": 6016,
+   "aspect": 1.0,
+   "aspectLabel": "1:1",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 35839026,
+   "dynamic": false,
+   "color": "#19263e",
+   "previews": [
+    {
+     "src": "previews/10-15-night-480.webp",
+     "width": 480,
+     "height": 480
+    },
+    {
+     "src": "previews/10-15-night-960.webp",
+     "width": 960,
+     "height": 960
+    },
+    {
+     "src": "previews/10-15-night-1600.webp",
+     "width": 1600,
+     "height": 1600
+    },
+    {
+     "src": "previews/10-15-night-2560.webp",
+     "width": 2560,
+     "height": 2560
+    }
+   ],
+   "order": 21
+  },
+  {
+   "id": "10-14-day-6k",
+   "file": "10-14-Day-6k.jpg",
+   "title": "Mojave Day",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.14",
+    "label": "10.14",
+    "name": "Mojave"
+   },
+   "year": 2018,
+   "category": "nature",
+   "appearance": "light",
+   "tone": "light",
+   "toneSource": "name",
+   "width": 6016,
+   "height": 3384,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 17611901,
+   "dynamic": false,
+   "color": "#6d5e5a",
+   "previews": [
+    {
+     "src": "previews/10-14-day-6k-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/10-14-day-6k-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/10-14-day-6k-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/10-14-day-6k-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 22
+  },
+  {
+   "id": "10-14-day",
+   "file": "10-14-Day.jpg",
+   "title": "Mojave Day",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.14",
+    "label": "10.14",
+    "name": "Mojave"
+   },
+   "year": 2018,
+   "category": "nature",
+   "appearance": "light",
+   "tone": "light",
+   "toneSource": "name",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 7228307,
+   "dynamic": false,
+   "color": "#6d5e5a",
+   "previews": [
+    {
+     "src": "previews/10-14-day-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/10-14-day-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/10-14-day-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/10-14-day-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 23
+  },
+  {
+   "id": "10-14-night-6k",
+   "file": "10-14-Night-6k.jpg",
+   "title": "Mojave Night",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.14",
+    "label": "10.14",
+    "name": "Mojave"
+   },
+   "year": 2018,
+   "category": "nature",
+   "appearance": "dark",
+   "tone": "dark",
+   "toneSource": "name",
+   "width": 6016,
+   "height": 3384,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 17235975,
+   "dynamic": false,
+   "color": "#242d44",
+   "previews": [
+    {
+     "src": "previews/10-14-night-6k-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/10-14-night-6k-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/10-14-night-6k-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/10-14-night-6k-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 24
+  },
+  {
+   "id": "10-14-night",
+   "file": "10-14-Night.jpg",
+   "title": "Mojave Night",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.14",
+    "label": "10.14",
+    "name": "Mojave"
+   },
+   "year": 2018,
+   "category": "nature",
+   "appearance": "dark",
+   "tone": "dark",
+   "toneSource": "name",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 9047626,
+   "dynamic": false,
+   "color": "#242d43",
+   "previews": [
+    {
+     "src": "previews/10-14-night-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/10-14-night-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/10-14-night-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/10-14-night-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 25
+  },
+  {
+   "id": "10-13-6k",
+   "file": "10-13-6k.jpg",
+   "title": "High Sierra",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.13",
+    "label": "10.13",
+    "name": "High Sierra"
+   },
+   "year": 2017,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 6016,
+   "height": 3384,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 29708487,
+   "dynamic": false,
+   "color": "#9b8873",
+   "previews": [
+    {
+     "src": "previews/10-13-6k-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/10-13-6k-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/10-13-6k-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/10-13-6k-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 26
+  },
+  {
+   "id": "10-13",
+   "file": "10-13.jpg",
+   "title": "High Sierra",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.13",
+    "label": "10.13",
+    "name": "High Sierra"
+   },
+   "year": 2017,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 20413039,
+   "dynamic": false,
+   "color": "#9b8873",
+   "previews": [
+    {
+     "src": "previews/10-13-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/10-13-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/10-13-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/10-13-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 27
+  },
+  {
+   "id": "10-12-6k",
+   "file": "10-12-6k.jpg",
+   "title": "Sierra",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.12",
+    "label": "10.12",
+    "name": "Sierra"
+   },
+   "year": 2016,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 6016,
+   "height": 3384,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 25446475,
+   "dynamic": false,
+   "color": "#715d63",
+   "previews": [
+    {
+     "src": "previews/10-12-6k-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/10-12-6k-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/10-12-6k-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/10-12-6k-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 28
+  },
+  {
+   "id": "10-12",
+   "file": "10-12.jpg",
+   "title": "Sierra",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.12",
+    "label": "10.12",
+    "name": "Sierra"
+   },
+   "year": 2016,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 13058176,
+   "dynamic": false,
+   "color": "#725d63",
+   "previews": [
+    {
+     "src": "previews/10-12-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/10-12-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/10-12-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/10-12-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 29
+  },
+  {
+   "id": "10-11-6k",
+   "file": "10-11-6k.jpg",
+   "title": "El Capitan",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.11",
+    "label": "10.11",
+    "name": "El Capitan"
+   },
+   "year": 2015,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 6016,
+   "height": 3760,
+   "aspect": 1.6,
+   "aspectLabel": "16:10",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 26719295,
+   "dynamic": false,
+   "color": "#71747d",
+   "previews": [
+    {
+     "src": "previews/10-11-6k-480.webp",
+     "width": 480,
+     "height": 300
+    },
+    {
+     "src": "previews/10-11-6k-960.webp",
+     "width": 960,
+     "height": 600
+    },
+    {
+     "src": "previews/10-11-6k-1600.webp",
+     "width": 1600,
+     "height": 1000
+    },
+    {
+     "src": "previews/10-11-6k-2560.webp",
+     "width": 2560,
+     "height": 1600
+    }
+   ],
+   "order": 30
+  },
+  {
+   "id": "10-11",
+   "file": "10-11.jpg",
+   "title": "El Capitan",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.11",
+    "label": "10.11",
+    "name": "El Capitan"
+   },
+   "year": 2015,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 3200,
+   "aspect": 1.6,
+   "aspectLabel": "16:10",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 13049105,
+   "dynamic": false,
+   "color": "#71747d",
+   "previews": [
+    {
+     "src": "previews/10-11-480.webp",
+     "width": 480,
+     "height": 300
+    },
+    {
+     "src": "previews/10-11-960.webp",
+     "width": 960,
+     "height": 600
+    },
+    {
+     "src": "previews/10-11-1600.webp",
+     "width": 1600,
+     "height": 1000
+    },
+    {
+     "src": "previews/10-11-2560.webp",
+     "width": 2560,
+     "height": 1600
+    }
+   ],
+   "order": 31
+  },
+  {
+   "id": "10-10-6k",
+   "file": "10-10-6k.jpg",
+   "title": "Yosemite",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.10",
+    "label": "10.10",
+    "name": "Yosemite"
+   },
+   "year": 2014,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 6016,
+   "height": 3384,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 23747798,
+   "dynamic": false,
+   "color": "#947c75",
+   "previews": [
+    {
+     "src": "previews/10-10-6k-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/10-10-6k-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/10-10-6k-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/10-10-6k-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 32
+  },
+  {
+   "id": "10-10",
+   "file": "10-10.jpg",
+   "title": "Yosemite",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.10",
+    "label": "10.10",
+    "name": "Yosemite"
+   },
+   "year": 2014,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5418,
+   "height": 3048,
+   "aspect": 1.7776,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 11914786,
+   "dynamic": false,
+   "color": "#947c75",
+   "previews": [
+    {
+     "src": "previews/10-10-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/10-10-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/10-10-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/10-10-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 33
+  },
+  {
+   "id": "10-9-6k",
+   "file": "10-9-6k.jpg",
+   "title": "Mavericks",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.9",
+    "label": "10.9",
+    "name": "Mavericks"
+   },
+   "year": 2013,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 6016,
+   "height": 3384,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 19591938,
+   "dynamic": false,
+   "color": "#347883",
+   "previews": [
+    {
+     "src": "previews/10-9-6k-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/10-9-6k-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/10-9-6k-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/10-9-6k-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 34
+  },
+  {
+   "id": "10-9",
+   "file": "10-9.jpg",
+   "title": "Mavericks",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.9",
+    "label": "10.9",
+    "name": "Mavericks"
+   },
+   "year": 2013,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 9353945,
+   "dynamic": false,
+   "color": "#347883",
+   "previews": [
+    {
+     "src": "previews/10-9-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/10-9-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/10-9-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/10-9-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 35
+  },
+  {
+   "id": "10-8-6k",
+   "file": "10-8-6k.jpg",
+   "title": "Mountain Lion",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.8",
+    "label": "10.8",
+    "name": "Mountain Lion"
+   },
+   "year": 2012,
+   "category": "space",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 6016,
+   "height": 3384,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 11063489,
+   "dynamic": false,
+   "color": "#2f4c63",
+   "previews": [
+    {
+     "src": "previews/10-8-6k-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/10-8-6k-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/10-8-6k-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/10-8-6k-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 36
+  },
+  {
+   "id": "10-8",
+   "file": "10-8.jpg",
+   "title": "Mountain Lion",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.8",
+    "label": "10.8",
+    "name": "Mountain Lion"
+   },
+   "year": 2012,
+   "category": "space",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 3860401,
+   "dynamic": false,
+   "color": "#2f4c63",
+   "previews": [
+    {
+     "src": "previews/10-8-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/10-8-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/10-8-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/10-8-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 37
+  },
+  {
+   "id": "10-7-6k",
+   "file": "10-7-6k.jpg",
+   "title": "Lion",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.7",
+    "label": "10.7",
+    "name": "Lion"
+   },
+   "year": 2011,
+   "category": "space",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 6016,
+   "height": 3760,
+   "aspect": 1.6,
+   "aspectLabel": "16:10",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 20011830,
+   "dynamic": false,
+   "color": "#2a4069",
+   "previews": [
+    {
+     "src": "previews/10-7-6k-480.webp",
+     "width": 480,
+     "height": 300
+    },
+    {
+     "src": "previews/10-7-6k-960.webp",
+     "width": 960,
+     "height": 600
+    },
+    {
+     "src": "previews/10-7-6k-1600.webp",
+     "width": 1600,
+     "height": 1000
+    },
+    {
+     "src": "previews/10-7-6k-2560.webp",
+     "width": 2560,
+     "height": 1600
+    }
+   ],
+   "order": 38
+  },
+  {
+   "id": "10-7",
+   "file": "10-7.png",
+   "title": "Lion",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.7",
+    "label": "10.7",
+    "name": "Lion"
+   },
+   "year": 2011,
+   "category": "space",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 3200,
+   "aspect": 1.6,
+   "aspectLabel": "16:10",
+   "resolution": "5K",
+   "format": "PNG",
+   "bytes": 18182235,
+   "dynamic": false,
+   "color": "#294069",
+   "previews": [
+    {
+     "src": "previews/10-7-480.webp",
+     "width": 480,
+     "height": 300
+    },
+    {
+     "src": "previews/10-7-960.webp",
+     "width": 960,
+     "height": 600
+    },
+    {
+     "src": "previews/10-7-1600.webp",
+     "width": 1600,
+     "height": 1000
+    },
+    {
+     "src": "previews/10-7-2560.webp",
+     "width": 2560,
+     "height": 1600
+    }
+   ],
+   "order": 39
+  },
+  {
+   "id": "10-6-6k",
+   "file": "10-6-6k.jpg",
+   "title": "Snow Leopard",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.6",
+    "label": "10.6",
+    "name": "Snow Leopard"
+   },
+   "year": 2009,
+   "category": "space",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 6016,
+   "height": 3760,
+   "aspect": 1.6,
+   "aspectLabel": "16:10",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 11338841,
+   "dynamic": false,
+   "color": "#643471",
+   "previews": [
+    {
+     "src": "previews/10-6-6k-480.webp",
+     "width": 480,
+     "height": 300
+    },
+    {
+     "src": "previews/10-6-6k-960.webp",
+     "width": 960,
+     "height": 600
+    },
+    {
+     "src": "previews/10-6-6k-1600.webp",
+     "width": 1600,
+     "height": 1000
+    },
+    {
+     "src": "previews/10-6-6k-2560.webp",
+     "width": 2560,
+     "height": 1600
+    }
+   ],
+   "order": 40
+  },
+  {
+   "id": "10-6",
+   "file": "10-6.png",
+   "title": "Snow Leopard",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.6",
+    "label": "10.6",
+    "name": "Snow Leopard"
+   },
+   "year": 2009,
+   "category": "space",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 3200,
+   "aspect": 1.6,
+   "aspectLabel": "16:10",
+   "resolution": "5K",
+   "format": "PNG",
+   "bytes": 9380038,
+   "dynamic": false,
+   "color": "#643471",
+   "previews": [
+    {
+     "src": "previews/10-6-480.webp",
+     "width": 480,
+     "height": 300
+    },
+    {
+     "src": "previews/10-6-960.webp",
+     "width": 960,
+     "height": 600
+    },
+    {
+     "src": "previews/10-6-1600.webp",
+     "width": 1600,
+     "height": 1000
+    },
+    {
+     "src": "previews/10-6-2560.webp",
+     "width": 2560,
+     "height": 1600
+    }
+   ],
+   "order": 41
+  },
+  {
+   "id": "10-6-server-6k",
+   "file": "10-6-Server-6k.jpg",
+   "title": "Snow Leopard Server",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.6",
+    "label": "10.6",
+    "name": "Snow Leopard"
+   },
+   "year": 2009,
+   "category": "space",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 6106,
+   "height": 3816,
+   "aspect": 1.6001,
+   "aspectLabel": "16:10",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 11595172,
+   "dynamic": false,
+   "color": "#283e84",
+   "previews": [
+    {
+     "src": "previews/10-6-server-6k-480.webp",
+     "width": 480,
+     "height": 300
+    },
+    {
+     "src": "previews/10-6-server-6k-960.webp",
+     "width": 960,
+     "height": 600
+    },
+    {
+     "src": "previews/10-6-server-6k-1600.webp",
+     "width": 1600,
+     "height": 1000
+    },
+    {
+     "src": "previews/10-6-server-6k-2560.webp",
+     "width": 2560,
+     "height": 1600
+    }
+   ],
+   "order": 42
+  },
+  {
+   "id": "10-6-server",
+   "file": "10-6-Server.jpg",
+   "title": "Snow Leopard Server",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.6",
+    "label": "10.6",
+    "name": "Snow Leopard"
+   },
+   "year": 2009,
+   "category": "space",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 3200,
+   "aspect": 1.6,
+   "aspectLabel": "16:10",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 8472585,
+   "dynamic": false,
+   "color": "#283e84",
+   "previews": [
+    {
+     "src": "previews/10-6-server-480.webp",
+     "width": 480,
+     "height": 300
+    },
+    {
+     "src": "previews/10-6-server-960.webp",
+     "width": 960,
+     "height": 600
+    },
+    {
+     "src": "previews/10-6-server-1600.webp",
+     "width": 1600,
+     "height": 1000
+    },
+    {
+     "src": "previews/10-6-server-2560.webp",
+     "width": 2560,
+     "height": 1600
+    }
+   ],
+   "order": 43
+  },
+  {
+   "id": "10-5-6k",
+   "file": "10-5-6k.jpg",
+   "title": "Leopard",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.5",
+    "label": "10.5",
+    "name": "Leopard"
+   },
+   "year": 2007,
+   "category": "space",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 6016,
+   "height": 3760,
+   "aspect": 1.6,
+   "aspectLabel": "16:10",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 10800750,
+   "dynamic": false,
+   "color": "#614468",
+   "previews": [
+    {
+     "src": "previews/10-5-6k-480.webp",
+     "width": 480,
+     "height": 300
+    },
+    {
+     "src": "previews/10-5-6k-960.webp",
+     "width": 960,
+     "height": 600
+    },
+    {
+     "src": "previews/10-5-6k-1600.webp",
+     "width": 1600,
+     "height": 1000
+    },
+    {
+     "src": "previews/10-5-6k-2560.webp",
+     "width": 2560,
+     "height": 1600
+    }
+   ],
+   "order": 44
+  },
+  {
+   "id": "10-5",
+   "file": "10-5.png",
+   "title": "Leopard",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.5",
+    "label": "10.5",
+    "name": "Leopard"
+   },
+   "year": 2007,
+   "category": "space",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 3200,
+   "aspect": 1.6,
+   "aspectLabel": "16:10",
+   "resolution": "5K",
+   "format": "PNG",
+   "bytes": 8997261,
+   "dynamic": false,
+   "color": "#614468",
+   "previews": [
+    {
+     "src": "previews/10-5-480.webp",
+     "width": 480,
+     "height": 300
+    },
+    {
+     "src": "previews/10-5-960.webp",
+     "width": 960,
+     "height": 600
+    },
+    {
+     "src": "previews/10-5-1600.webp",
+     "width": 1600,
+     "height": 1000
+    },
+    {
+     "src": "previews/10-5-2560.webp",
+     "width": 2560,
+     "height": 1600
+    }
+   ],
+   "order": 45
+  },
+  {
+   "id": "10-5-server-6k",
+   "file": "10-5-Server-6k.jpg",
+   "title": "Leopard Server",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.5",
+    "label": "10.5",
+    "name": "Leopard"
+   },
+   "year": 2007,
+   "category": "space",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 6016,
+   "height": 3760,
+   "aspect": 1.6,
+   "aspectLabel": "16:10",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 6514569,
+   "dynamic": false,
+   "color": "#385193",
+   "previews": [
+    {
+     "src": "previews/10-5-server-6k-480.webp",
+     "width": 480,
+     "height": 300
+    },
+    {
+     "src": "previews/10-5-server-6k-960.webp",
+     "width": 960,
+     "height": 600
+    },
+    {
+     "src": "previews/10-5-server-6k-1600.webp",
+     "width": 1600,
+     "height": 1000
+    },
+    {
+     "src": "previews/10-5-server-6k-2560.webp",
+     "width": 2560,
+     "height": 1600
+    }
+   ],
+   "order": 46
+  },
+  {
+   "id": "10-5-server",
+   "file": "10-5-Server.jpg",
+   "title": "Leopard Server",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.5",
+    "label": "10.5",
+    "name": "Leopard"
+   },
+   "year": 2007,
+   "category": "space",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 3200,
+   "aspect": 1.6,
+   "aspectLabel": "16:10",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 6223378,
+   "dynamic": false,
+   "color": "#385193",
+   "previews": [
+    {
+     "src": "previews/10-5-server-480.webp",
+     "width": 480,
+     "height": 300
+    },
+    {
+     "src": "previews/10-5-server-960.webp",
+     "width": 960,
+     "height": 600
+    },
+    {
+     "src": "previews/10-5-server-1600.webp",
+     "width": 1600,
+     "height": 1000
+    },
+    {
+     "src": "previews/10-5-server-2560.webp",
+     "width": 2560,
+     "height": 1600
+    }
+   ],
+   "order": 47
+  },
+  {
+   "id": "10-4-6k",
+   "file": "10-4-6k.jpg",
+   "title": "Tiger",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.4",
+    "label": "10.4",
+    "name": "Tiger"
+   },
+   "year": 2005,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 6016,
+   "height": 3760,
+   "aspect": 1.6,
+   "aspectLabel": "16:10",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 5652416,
+   "dynamic": false,
+   "color": "#3d6da7",
+   "previews": [
+    {
+     "src": "previews/10-4-6k-480.webp",
+     "width": 480,
+     "height": 300
+    },
+    {
+     "src": "previews/10-4-6k-960.webp",
+     "width": 960,
+     "height": 600
+    },
+    {
+     "src": "previews/10-4-6k-1600.webp",
+     "width": 1600,
+     "height": 1000
+    },
+    {
+     "src": "previews/10-4-6k-2560.webp",
+     "width": 2560,
+     "height": 1600
+    }
+   ],
+   "order": 48
+  },
+  {
+   "id": "10-4",
+   "file": "10-4.png",
+   "title": "Tiger",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.4",
+    "label": "10.4",
+    "name": "Tiger"
+   },
+   "year": 2005,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 3200,
+   "aspect": 1.6,
+   "aspectLabel": "16:10",
+   "resolution": "5K",
+   "format": "PNG",
+   "bytes": 6083219,
+   "dynamic": false,
+   "color": "#3d6da7",
+   "previews": [
+    {
+     "src": "previews/10-4-480.webp",
+     "width": 480,
+     "height": 300
+    },
+    {
+     "src": "previews/10-4-960.webp",
+     "width": 960,
+     "height": 600
+    },
+    {
+     "src": "previews/10-4-1600.webp",
+     "width": 1600,
+     "height": 1000
+    },
+    {
+     "src": "previews/10-4-2560.webp",
+     "width": 2560,
+     "height": 1600
+    }
+   ],
+   "order": 49
+  },
+  {
+   "id": "10-3-6k",
+   "file": "10-3-6k.jpg",
+   "title": "Panther",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.3",
+    "label": "10.3",
+    "name": "Panther"
+   },
+   "year": 2003,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 6016,
+   "height": 3760,
+   "aspect": 1.6,
+   "aspectLabel": "16:10",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 4792059,
+   "dynamic": false,
+   "color": "#3d73a9",
+   "previews": [
+    {
+     "src": "previews/10-3-6k-480.webp",
+     "width": 480,
+     "height": 300
+    },
+    {
+     "src": "previews/10-3-6k-960.webp",
+     "width": 960,
+     "height": 600
+    },
+    {
+     "src": "previews/10-3-6k-1600.webp",
+     "width": 1600,
+     "height": 1000
+    },
+    {
+     "src": "previews/10-3-6k-2560.webp",
+     "width": 2560,
+     "height": 1600
+    }
+   ],
+   "order": 50
+  },
+  {
+   "id": "10-3",
+   "file": "10-3.png",
+   "title": "Panther",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.3",
+    "label": "10.3",
+    "name": "Panther"
+   },
+   "year": 2003,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 3200,
+   "aspect": 1.6,
+   "aspectLabel": "16:10",
+   "resolution": "5K",
+   "format": "PNG",
+   "bytes": 3040632,
+   "dynamic": false,
+   "color": "#3d73a9",
+   "previews": [
+    {
+     "src": "previews/10-3-480.webp",
+     "width": 480,
+     "height": 300
+    },
+    {
+     "src": "previews/10-3-960.webp",
+     "width": 960,
+     "height": 600
+    },
+    {
+     "src": "previews/10-3-1600.webp",
+     "width": 1600,
+     "height": 1000
+    },
+    {
+     "src": "previews/10-3-2560.webp",
+     "width": 2560,
+     "height": 1600
+    }
+   ],
+   "order": 51
+  },
+  {
+   "id": "10-2-6k",
+   "file": "10-2-6k.jpg",
+   "title": "Jaguar",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.2",
+    "label": "10.2",
+    "name": "Jaguar"
+   },
+   "year": 2002,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 6016,
+   "height": 3760,
+   "aspect": 1.6,
+   "aspectLabel": "16:10",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 4708225,
+   "dynamic": false,
+   "color": "#4a80b5",
+   "previews": [
+    {
+     "src": "previews/10-2-6k-480.webp",
+     "width": 480,
+     "height": 300
+    },
+    {
+     "src": "previews/10-2-6k-960.webp",
+     "width": 960,
+     "height": 600
+    },
+    {
+     "src": "previews/10-2-6k-1600.webp",
+     "width": 1600,
+     "height": 1000
+    },
+    {
+     "src": "previews/10-2-6k-2560.webp",
+     "width": 2560,
+     "height": 1600
+    }
+   ],
+   "order": 52
+  },
+  {
+   "id": "10-2",
+   "file": "10-2.png",
+   "title": "Jaguar",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.2",
+    "label": "10.2",
+    "name": "Jaguar"
+   },
+   "year": 2002,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 3200,
+   "aspect": 1.6,
+   "aspectLabel": "16:10",
+   "resolution": "5K",
+   "format": "PNG",
+   "bytes": 2930597,
+   "dynamic": false,
+   "color": "#4a80b4",
+   "previews": [
+    {
+     "src": "previews/10-2-480.webp",
+     "width": 480,
+     "height": 300
+    },
+    {
+     "src": "previews/10-2-960.webp",
+     "width": 960,
+     "height": 600
+    },
+    {
+     "src": "previews/10-2-1600.webp",
+     "width": 1600,
+     "height": 1000
+    },
+    {
+     "src": "previews/10-2-2560.webp",
+     "width": 2560,
+     "height": 1600
+    }
+   ],
+   "order": 53
+  },
+  {
+   "id": "10-0-10-1-6k",
+   "file": "10-0_10-1-6k.jpg",
+   "title": "Cheetah & Puma",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.0",
+    "label": "10.0–10.1",
+    "name": "Cheetah & Puma"
+   },
+   "year": 2001,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 6016,
+   "height": 4512,
+   "aspect": 1.3333,
+   "aspectLabel": "4:3",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 4815717,
+   "dynamic": false,
+   "color": "#4f7db7",
+   "previews": [
+    {
+     "src": "previews/10-0-10-1-6k-480.webp",
+     "width": 480,
+     "height": 360
+    },
+    {
+     "src": "previews/10-0-10-1-6k-960.webp",
+     "width": 960,
+     "height": 720
+    },
+    {
+     "src": "previews/10-0-10-1-6k-1600.webp",
+     "width": 1600,
+     "height": 1200
+    },
+    {
+     "src": "previews/10-0-10-1-6k-2560.webp",
+     "width": 2560,
+     "height": 1920
+    }
+   ],
+   "order": 54
+  },
+  {
+   "id": "10-0-10-1",
+   "file": "10-0_10.1.png",
+   "title": "Cheetah & Puma",
+   "collection": "system",
+   "group": null,
+   "version": {
+    "key": "10.0",
+    "label": "10.0–10.1",
+    "name": "Cheetah & Puma"
+   },
+   "year": 2001,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 3840,
+   "aspect": 1.3333,
+   "aspectLabel": "4:3",
+   "resolution": "5K",
+   "format": "PNG",
+   "bytes": 2594559,
+   "dynamic": false,
+   "color": "#4f7cb7",
+   "previews": [
+    {
+     "src": "previews/10-0-10-1-480.webp",
+     "width": 480,
+     "height": 360
+    },
+    {
+     "src": "previews/10-0-10-1-960.webp",
+     "width": 960,
+     "height": 720
+    },
+    {
+     "src": "previews/10-0-10-1-1600.webp",
+     "width": 1600,
+     "height": 1200
+    },
+    {
+     "src": "previews/10-0-10-1-2560.webp",
+     "width": 2560,
+     "height": 1920
+    }
+   ],
+   "order": 55
+  },
+  {
+   "id": "abstract",
+   "file": "Abstract.jpg",
+   "title": "Abstract",
+   "collection": "bundled",
+   "group": "Abstract",
+   "version": null,
+   "year": null,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 15198281,
+   "dynamic": false,
+   "color": "#309172",
+   "previews": [
+    {
+     "src": "previews/abstract-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/abstract-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/abstract-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/abstract-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 56
+  },
+  {
+   "id": "abstract-1",
+   "file": "Abstract 1.jpg",
+   "title": "Abstract 1",
+   "collection": "bundled",
+   "group": "Abstract",
+   "version": null,
+   "year": null,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 9031163,
+   "dynamic": false,
+   "color": "#362f54",
+   "previews": [
+    {
+     "src": "previews/abstract-1-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/abstract-1-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/abstract-1-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/abstract-1-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 57
+  },
+  {
+   "id": "abstract-2",
+   "file": "Abstract 2.jpg",
+   "title": "Abstract 2",
+   "collection": "bundled",
+   "group": "Abstract",
+   "version": null,
+   "year": null,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 9388273,
+   "dynamic": false,
+   "color": "#907d87",
+   "previews": [
+    {
+     "src": "previews/abstract-2-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/abstract-2-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/abstract-2-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/abstract-2-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 58
+  },
+  {
+   "id": "abstract-3",
+   "file": "Abstract 3.jpg",
+   "title": "Abstract 3",
+   "collection": "bundled",
+   "group": "Abstract",
+   "version": null,
+   "year": null,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 9789556,
+   "dynamic": false,
+   "color": "#a68299",
+   "previews": [
+    {
+     "src": "previews/abstract-3-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/abstract-3-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/abstract-3-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/abstract-3-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 59
+  },
+  {
+   "id": "abstract-4",
+   "file": "Abstract 4.jpg",
+   "title": "Abstract 4",
+   "collection": "bundled",
+   "group": "Abstract",
+   "version": null,
+   "year": null,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 11353447,
+   "dynamic": false,
+   "color": "#65466a",
+   "previews": [
+    {
+     "src": "previews/abstract-4-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/abstract-4-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/abstract-4-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/abstract-4-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 60
+  },
+  {
+   "id": "abstract-shapes",
+   "file": "Abstract Shapes.jpg",
+   "title": "Abstract Shapes",
+   "collection": "bundled",
+   "group": "Abstract",
+   "version": null,
+   "year": null,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 5531590,
+   "dynamic": false,
+   "color": "#ac5643",
+   "previews": [
+    {
+     "src": "previews/abstract-shapes-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/abstract-shapes-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/abstract-shapes-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/abstract-shapes-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 61
+  },
+  {
+   "id": "abstract-shapes-2",
+   "file": "Abstract Shapes 2.jpg",
+   "title": "Abstract Shapes 2",
+   "collection": "bundled",
+   "group": "Abstract",
+   "version": null,
+   "year": null,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 16650672,
+   "dynamic": false,
+   "color": "#6c4a4c",
+   "previews": [
+    {
+     "src": "previews/abstract-shapes-2-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/abstract-shapes-2-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/abstract-shapes-2-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/abstract-shapes-2-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 62
+  },
+  {
+   "id": "antelope-canyon",
+   "file": "Antelope Canyon.jpg",
+   "title": "Antelope Canyon",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 10542108,
+   "dynamic": false,
+   "color": "#6e2b37",
+   "previews": [
+    {
+     "src": "previews/antelope-canyon-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/antelope-canyon-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/antelope-canyon-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/antelope-canyon-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 63
+  },
+  {
+   "id": "appearance",
+   "file": "Appearance.heic",
+   "title": "Appearance",
+   "collection": "bundled",
+   "group": "Dynamic",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 6016,
+   "height": 6016,
+   "aspect": 1.0,
+   "aspectLabel": "1:1",
+   "resolution": "6K",
+   "format": "HEIC",
+   "bytes": 45862800,
+   "dynamic": true,
+   "color": "#504d61",
+   "previews": [
+    {
+     "src": "previews/appearance-480.webp",
+     "width": 480,
+     "height": 480
+    },
+    {
+     "src": "previews/appearance-960.webp",
+     "width": 960,
+     "height": 960
+    },
+    {
+     "src": "previews/appearance-1600.webp",
+     "width": 1600,
+     "height": 1600
+    },
+    {
+     "src": "previews/appearance-2560.webp",
+     "width": 2560,
+     "height": 2560
+    }
+   ],
+   "order": 64
+  },
+  {
+   "id": "bahamas-aerial",
+   "file": "Bahamas Aerial.jpg",
+   "title": "Bahamas Aerial",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 9559748,
+   "dynamic": false,
+   "color": "#0285aa",
+   "previews": [
+    {
+     "src": "previews/bahamas-aerial-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/bahamas-aerial-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/bahamas-aerial-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/bahamas-aerial-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 65
+  },
+  {
+   "id": "blue-pond",
+   "file": "Blue Pond.jpg",
+   "title": "Blue Pond",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 9453859,
+   "dynamic": false,
+   "color": "#76a0bc",
+   "previews": [
+    {
+     "src": "previews/blue-pond-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/blue-pond-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/blue-pond-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/blue-pond-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 66
+  },
+  {
+   "id": "chroma-1",
+   "file": "Chroma 1.jpg",
+   "title": "Chroma 1",
+   "collection": "bundled",
+   "group": "Chroma",
+   "version": null,
+   "year": null,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 16414226,
+   "dynamic": false,
+   "color": "#976153",
+   "previews": [
+    {
+     "src": "previews/chroma-1-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/chroma-1-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/chroma-1-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/chroma-1-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 67
+  },
+  {
+   "id": "chroma-2",
+   "file": "Chroma 2.jpg",
+   "title": "Chroma 2",
+   "collection": "bundled",
+   "group": "Chroma",
+   "version": null,
+   "year": null,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 22853829,
+   "dynamic": false,
+   "color": "#a8937e",
+   "previews": [
+    {
+     "src": "previews/chroma-2-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/chroma-2-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/chroma-2-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/chroma-2-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 68
+  },
+  {
+   "id": "color-burst-1",
+   "file": "Color Burst 1.jpg",
+   "title": "Color Burst 1",
+   "collection": "bundled",
+   "group": "Color Burst",
+   "version": null,
+   "year": null,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 7108547,
+   "dynamic": false,
+   "color": "#361a17",
+   "previews": [
+    {
+     "src": "previews/color-burst-1-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/color-burst-1-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/color-burst-1-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/color-burst-1-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 69
+  },
+  {
+   "id": "color-burst-2",
+   "file": "Color Burst 2.jpg",
+   "title": "Color Burst 2",
+   "collection": "bundled",
+   "group": "Color Burst",
+   "version": null,
+   "year": null,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 7274097,
+   "dynamic": false,
+   "color": "#0b1e29",
+   "previews": [
+    {
+     "src": "previews/color-burst-2-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/color-burst-2-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/color-burst-2-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/color-burst-2-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 70
+  },
+  {
+   "id": "color-burst-3",
+   "file": "Color Burst 3.jpg",
+   "title": "Color Burst 3",
+   "collection": "bundled",
+   "group": "Color Burst",
+   "version": null,
+   "year": null,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 6396809,
+   "dynamic": false,
+   "color": "#23162b",
+   "previews": [
+    {
+     "src": "previews/color-burst-3-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/color-burst-3-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/color-burst-3-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/color-burst-3-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 71
+  },
+  {
+   "id": "death-valley",
+   "file": "Death Valley.jpg",
+   "title": "Death Valley",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 15995340,
+   "dynamic": false,
+   "color": "#5871a5",
+   "previews": [
+    {
+     "src": "previews/death-valley-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/death-valley-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/death-valley-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/death-valley-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 72
+  },
+  {
+   "id": "desert",
+   "file": "Desert.jpg",
+   "title": "Desert",
+   "collection": "bundled",
+   "group": "Desert",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 7774590,
+   "dynamic": false,
+   "color": "#b6828d",
+   "previews": [
+    {
+     "src": "previews/desert-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/desert-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/desert-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/desert-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 73
+  },
+  {
+   "id": "desert-1",
+   "file": "Desert 1.jpg",
+   "title": "Desert 1",
+   "collection": "bundled",
+   "group": "Desert",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 6664596,
+   "dynamic": false,
+   "color": "#a29cb1",
+   "previews": [
+    {
+     "src": "previews/desert-1-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/desert-1-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/desert-1-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/desert-1-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 74
+  },
+  {
+   "id": "desert-2",
+   "file": "Desert 2.jpg",
+   "title": "Desert 2",
+   "collection": "bundled",
+   "group": "Desert",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 8615403,
+   "dynamic": false,
+   "color": "#516a81",
+   "previews": [
+    {
+     "src": "previews/desert-2-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/desert-2-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/desert-2-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/desert-2-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 75
+  },
+  {
+   "id": "desert-3",
+   "file": "Desert 3.jpg",
+   "title": "Desert 3",
+   "collection": "bundled",
+   "group": "Desert",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 6246781,
+   "dynamic": false,
+   "color": "#c1acc5",
+   "previews": [
+    {
+     "src": "previews/desert-3-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/desert-3-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/desert-3-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/desert-3-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 76
+  },
+  {
+   "id": "desert-4",
+   "file": "Desert 4.jpg",
+   "title": "Desert 4",
+   "collection": "bundled",
+   "group": "Desert",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 3668546,
+   "dynamic": false,
+   "color": "#0f0c0c",
+   "previews": [
+    {
+     "src": "previews/desert-4-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/desert-4-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/desert-4-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/desert-4-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 77
+  },
+  {
+   "id": "desert-5",
+   "file": "Desert 5.jpg",
+   "title": "Desert 5",
+   "collection": "bundled",
+   "group": "Desert",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 10281927,
+   "dynamic": false,
+   "color": "#cec7ac",
+   "previews": [
+    {
+     "src": "previews/desert-5-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/desert-5-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/desert-5-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/desert-5-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 78
+  },
+  {
+   "id": "desert-6",
+   "file": "Desert 6.jpg",
+   "title": "Desert 6",
+   "collection": "bundled",
+   "group": "Desert",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 7660221,
+   "dynamic": false,
+   "color": "#181923",
+   "previews": [
+    {
+     "src": "previews/desert-6-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/desert-6-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/desert-6-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/desert-6-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 79
+  },
+  {
+   "id": "desert-7",
+   "file": "Desert 7.jpg",
+   "title": "Desert 7",
+   "collection": "bundled",
+   "group": "Desert",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 8782022,
+   "dynamic": false,
+   "color": "#2e292c",
+   "previews": [
+    {
+     "src": "previews/desert-7-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/desert-7-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/desert-7-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/desert-7-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 80
+  },
+  {
+   "id": "earth-and-moon",
+   "file": "Earth and Moon.jpg",
+   "title": "Earth and Moon",
+   "collection": "bundled",
+   "group": "Space",
+   "version": null,
+   "year": null,
+   "category": "space",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 3978091,
+   "dynamic": false,
+   "color": "#4d6788",
+   "previews": [
+    {
+     "src": "previews/earth-and-moon-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/earth-and-moon-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/earth-and-moon-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/earth-and-moon-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 81
+  },
+  {
+   "id": "earth-horizon",
+   "file": "Earth Horizon.jpg",
+   "title": "Earth Horizon",
+   "collection": "bundled",
+   "group": "Space",
+   "version": null,
+   "year": null,
+   "category": "space",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 4453675,
+   "dynamic": false,
+   "color": "#72797a",
+   "previews": [
+    {
+     "src": "previews/earth-horizon-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/earth-horizon-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/earth-horizon-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/earth-horizon-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 82
+  },
+  {
+   "id": "el-capitan",
+   "file": "El Capitan.jpg",
+   "title": "El Capitan",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 3200,
+   "aspect": 1.6,
+   "aspectLabel": "16:10",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 13049105,
+   "dynamic": false,
+   "color": "#71747d",
+   "previews": [
+    {
+     "src": "previews/el-capitan-480.webp",
+     "width": 480,
+     "height": 300
+    },
+    {
+     "src": "previews/el-capitan-960.webp",
+     "width": 960,
+     "height": 600
+    },
+    {
+     "src": "previews/el-capitan-1600.webp",
+     "width": 1600,
+     "height": 1000
+    },
+    {
+     "src": "previews/el-capitan-2560.webp",
+     "width": 2560,
+     "height": 1600
+    }
+   ],
+   "order": 83
+  },
+  {
+   "id": "el-capitan-2",
+   "file": "El Capitan 2.jpg",
+   "title": "El Capitan 2",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 3200,
+   "aspect": 1.6,
+   "aspectLabel": "16:10",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 11965545,
+   "dynamic": false,
+   "color": "#375485",
+   "previews": [
+    {
+     "src": "previews/el-capitan-2-480.webp",
+     "width": 480,
+     "height": 300
+    },
+    {
+     "src": "previews/el-capitan-2-960.webp",
+     "width": 960,
+     "height": 600
+    },
+    {
+     "src": "previews/el-capitan-2-1600.webp",
+     "width": 1600,
+     "height": 1000
+    },
+    {
+     "src": "previews/el-capitan-2-2560.webp",
+     "width": 2560,
+     "height": 1600
+    }
+   ],
+   "order": 84
+  },
+  {
+   "id": "elephant",
+   "file": "Elephant.jpg",
+   "title": "Elephant",
+   "collection": "bundled",
+   "group": "Animals",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 8811254,
+   "dynamic": false,
+   "color": "#b5af8c",
+   "previews": [
+    {
+     "src": "previews/elephant-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/elephant-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/elephant-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/elephant-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 85
+  },
+  {
+   "id": "floating-ice",
+   "file": "Floating Ice.jpg",
+   "title": "Floating Ice",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 8227167,
+   "dynamic": false,
+   "color": "#99b3ca",
+   "previews": [
+    {
+     "src": "previews/floating-ice-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/floating-ice-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/floating-ice-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/floating-ice-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 86
+  },
+  {
+   "id": "flower-1",
+   "file": "Flower 1.jpg",
+   "title": "Flower 1",
+   "collection": "bundled",
+   "group": "Flowers",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 6774502,
+   "dynamic": false,
+   "color": "#242a37",
+   "previews": [
+    {
+     "src": "previews/flower-1-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/flower-1-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/flower-1-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/flower-1-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 87
+  },
+  {
+   "id": "flower-10",
+   "file": "Flower 10.jpg",
+   "title": "Flower 10",
+   "collection": "bundled",
+   "group": "Flowers",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 22387196,
+   "dynamic": false,
+   "color": "#858cb5",
+   "previews": [
+    {
+     "src": "previews/flower-10-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/flower-10-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/flower-10-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/flower-10-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 88
+  },
+  {
+   "id": "flower-2",
+   "file": "Flower 2.jpg",
+   "title": "Flower 2",
+   "collection": "bundled",
+   "group": "Flowers",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 5257434,
+   "dynamic": false,
+   "color": "#16121a",
+   "previews": [
+    {
+     "src": "previews/flower-2-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/flower-2-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/flower-2-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/flower-2-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 89
+  },
+  {
+   "id": "flower-3",
+   "file": "Flower 3.jpg",
+   "title": "Flower 3",
+   "collection": "bundled",
+   "group": "Flowers",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 15312220,
+   "dynamic": false,
+   "color": "#201c13",
+   "previews": [
+    {
+     "src": "previews/flower-3-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/flower-3-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/flower-3-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/flower-3-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 90
+  },
+  {
+   "id": "flower-4",
+   "file": "Flower 4.jpg",
+   "title": "Flower 4",
+   "collection": "bundled",
+   "group": "Flowers",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 9487887,
+   "dynamic": false,
+   "color": "#221122",
+   "previews": [
+    {
+     "src": "previews/flower-4-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/flower-4-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/flower-4-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/flower-4-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 91
+  },
+  {
+   "id": "flower-5",
+   "file": "Flower 5.jpg",
+   "title": "Flower 5",
+   "collection": "bundled",
+   "group": "Flowers",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 19584203,
+   "dynamic": false,
+   "color": "#f17846",
+   "previews": [
+    {
+     "src": "previews/flower-5-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/flower-5-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/flower-5-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/flower-5-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 92
+  },
+  {
+   "id": "flower-6",
+   "file": "Flower 6.jpg",
+   "title": "Flower 6",
+   "collection": "bundled",
+   "group": "Flowers",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 13486258,
+   "dynamic": false,
+   "color": "#4e4795",
+   "previews": [
+    {
+     "src": "previews/flower-6-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/flower-6-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/flower-6-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/flower-6-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 93
+  },
+  {
+   "id": "flower-7",
+   "file": "Flower 7.jpg",
+   "title": "Flower 7",
+   "collection": "bundled",
+   "group": "Flowers",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 17424096,
+   "dynamic": false,
+   "color": "#a8737f",
+   "previews": [
+    {
+     "src": "previews/flower-7-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/flower-7-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/flower-7-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/flower-7-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 94
+  },
+  {
+   "id": "flower-8",
+   "file": "Flower 8.jpg",
+   "title": "Flower 8",
+   "collection": "bundled",
+   "group": "Flowers",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 14202390,
+   "dynamic": false,
+   "color": "#634f93",
+   "previews": [
+    {
+     "src": "previews/flower-8-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/flower-8-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/flower-8-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/flower-8-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 95
+  },
+  {
+   "id": "flower-9",
+   "file": "Flower 9.jpg",
+   "title": "Flower 9",
+   "collection": "bundled",
+   "group": "Flowers",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 17649044,
+   "dynamic": false,
+   "color": "#91618d",
+   "previews": [
+    {
+     "src": "previews/flower-9-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/flower-9-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/flower-9-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/flower-9-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 96
+  },
+  {
+   "id": "foggy-forest",
+   "file": "Foggy Forest.jpg",
+   "title": "Foggy Forest",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 4360018,
+   "dynamic": false,
+   "color": "#a29166",
+   "previews": [
+    {
+     "src": "previews/foggy-forest-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/foggy-forest-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/foggy-forest-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/foggy-forest-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 97
+  },
+  {
+   "id": "foxtail-barley",
+   "file": "Foxtail Barley.jpg",
+   "title": "Foxtail Barley",
+   "collection": "bundled",
+   "group": "Flowers",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 8105378,
+   "dynamic": false,
+   "color": "#bd8074",
+   "previews": [
+    {
+     "src": "previews/foxtail-barley-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/foxtail-barley-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/foxtail-barley-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/foxtail-barley-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 98
+  },
+  {
+   "id": "high-sierra",
+   "file": "High Sierra.jpg",
+   "title": "High Sierra",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 20413039,
+   "dynamic": false,
+   "color": "#9b8873",
+   "previews": [
+    {
+     "src": "previews/high-sierra-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/high-sierra-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/high-sierra-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/high-sierra-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 99
+  },
+  {
+   "id": "ink-cloud",
+   "file": "Ink Cloud.jpg",
+   "title": "Ink Cloud",
+   "collection": "bundled",
+   "group": "Other",
+   "version": null,
+   "year": null,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 3643916,
+   "dynamic": false,
+   "color": "#173655",
+   "previews": [
+    {
+     "src": "previews/ink-cloud-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/ink-cloud-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/ink-cloud-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/ink-cloud-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 100
+  },
+  {
+   "id": "lake",
+   "file": "Lake.jpg",
+   "title": "Lake",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 4821112,
+   "dynamic": false,
+   "color": "#6a6581",
+   "previews": [
+    {
+     "src": "previews/lake-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/lake-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/lake-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/lake-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 101
+  },
+  {
+   "id": "lion",
+   "file": "Lion.jpg",
+   "title": "Lion",
+   "collection": "bundled",
+   "group": "Animals",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 3200,
+   "height": 2000,
+   "aspect": 1.6,
+   "aspectLabel": "16:10",
+   "resolution": "< 4K",
+   "format": "JPEG",
+   "bytes": 4405310,
+   "dynamic": false,
+   "color": "#8d6335",
+   "previews": [
+    {
+     "src": "previews/lion-480.webp",
+     "width": 480,
+     "height": 300
+    },
+    {
+     "src": "previews/lion-960.webp",
+     "width": 960,
+     "height": 600
+    },
+    {
+     "src": "previews/lion-1600.webp",
+     "width": 1600,
+     "height": 1000
+    },
+    {
+     "src": "previews/lion-2560.webp",
+     "width": 2560,
+     "height": 1600
+    }
+   ],
+   "order": 102
+  },
+  {
+   "id": "milky-way",
+   "file": "Milky Way.jpg",
+   "title": "Milky Way",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 5509505,
+   "dynamic": false,
+   "color": "#305496",
+   "previews": [
+    {
+     "src": "previews/milky-way-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/milky-way-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/milky-way-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/milky-way-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 103
+  },
+  {
+   "id": "mojave-day",
+   "file": "Mojave Day.jpg",
+   "title": "Mojave Day",
+   "collection": "bundled",
+   "group": "Other",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": "light",
+   "tone": "light",
+   "toneSource": "name",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 7228307,
+   "dynamic": false,
+   "color": "#6d5e5a",
+   "previews": [
+    {
+     "src": "previews/mojave-day-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/mojave-day-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/mojave-day-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/mojave-day-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 104
+  },
+  {
+   "id": "mojave-night",
+   "file": "Mojave Night.jpg",
+   "title": "Mojave Night",
+   "collection": "bundled",
+   "group": "Other",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": "dark",
+   "tone": "dark",
+   "toneSource": "name",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 9047626,
+   "dynamic": false,
+   "color": "#242d43",
+   "previews": [
+    {
+     "src": "previews/mojave-night-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/mojave-night-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/mojave-night-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/mojave-night-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 105
+  },
+  {
+   "id": "mountain-range",
+   "file": "Mountain Range.jpg",
+   "title": "Mountain Range",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 4487740,
+   "dynamic": false,
+   "color": "#748184",
+   "previews": [
+    {
+     "src": "previews/mountain-range-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/mountain-range-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/mountain-range-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/mountain-range-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 106
+  },
+  {
+   "id": "poppies",
+   "file": "Poppies.jpg",
+   "title": "Poppies",
+   "collection": "bundled",
+   "group": "Flowers",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 9862917,
+   "dynamic": false,
+   "color": "#a78d69",
+   "previews": [
+    {
+     "src": "previews/poppies-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/poppies-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/poppies-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/poppies-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 107
+  },
+  {
+   "id": "reflection-1",
+   "file": "Reflection 1.jpg",
+   "title": "Reflection 1",
+   "collection": "bundled",
+   "group": "Reflections",
+   "version": null,
+   "year": null,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 8504028,
+   "dynamic": false,
+   "color": "#98959b",
+   "previews": [
+    {
+     "src": "previews/reflection-1-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/reflection-1-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/reflection-1-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/reflection-1-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 108
+  },
+  {
+   "id": "reflection-2",
+   "file": "Reflection 2.jpg",
+   "title": "Reflection 2",
+   "collection": "bundled",
+   "group": "Reflections",
+   "version": null,
+   "year": null,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 8353973,
+   "dynamic": false,
+   "color": "#edb59b",
+   "previews": [
+    {
+     "src": "previews/reflection-2-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/reflection-2-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/reflection-2-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/reflection-2-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 109
+  },
+  {
+   "id": "reflection-3",
+   "file": "Reflection 3.jpg",
+   "title": "Reflection 3",
+   "collection": "bundled",
+   "group": "Reflections",
+   "version": null,
+   "year": null,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 7990978,
+   "dynamic": false,
+   "color": "#c4d9c3",
+   "previews": [
+    {
+     "src": "previews/reflection-3-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/reflection-3-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/reflection-3-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/reflection-3-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 110
+  },
+  {
+   "id": "reflection-4",
+   "file": "Reflection 4.jpg",
+   "title": "Reflection 4",
+   "collection": "bundled",
+   "group": "Reflections",
+   "version": null,
+   "year": null,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 9619057,
+   "dynamic": false,
+   "color": "#7e7fa3",
+   "previews": [
+    {
+     "src": "previews/reflection-4-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/reflection-4-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/reflection-4-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/reflection-4-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 111
+  },
+  {
+   "id": "rice-paddy",
+   "file": "Rice Paddy.jpg",
+   "title": "Rice Paddy",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 22455727,
+   "dynamic": false,
+   "color": "#578328",
+   "previews": [
+    {
+     "src": "previews/rice-paddy-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/rice-paddy-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/rice-paddy-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/rice-paddy-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 112
+  },
+  {
+   "id": "rolling-waves",
+   "file": "Rolling Waves.jpg",
+   "title": "Rolling Waves",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 4570773,
+   "dynamic": false,
+   "color": "#93999d",
+   "previews": [
+    {
+     "src": "previews/rolling-waves-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/rolling-waves-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/rolling-waves-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/rolling-waves-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 113
+  },
+  {
+   "id": "sierra",
+   "file": "Sierra.jpg",
+   "title": "Sierra",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 13058176,
+   "dynamic": false,
+   "color": "#725d63",
+   "previews": [
+    {
+     "src": "previews/sierra-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/sierra-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/sierra-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/sierra-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 114
+  },
+  {
+   "id": "sierra-2",
+   "file": "Sierra 2.jpg",
+   "title": "Sierra 2",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 12291604,
+   "dynamic": false,
+   "color": "#80636b",
+   "previews": [
+    {
+     "src": "previews/sierra-2-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/sierra-2-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/sierra-2-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/sierra-2-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 115
+  },
+  {
+   "id": "snow",
+   "file": "Snow.jpg",
+   "title": "Snow",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 3200,
+   "height": 2000,
+   "aspect": 1.6,
+   "aspectLabel": "16:10",
+   "resolution": "< 4K",
+   "format": "JPEG",
+   "bytes": 2126390,
+   "dynamic": false,
+   "color": "#c1c7d6",
+   "previews": [
+    {
+     "src": "previews/snow-480.webp",
+     "width": 480,
+     "height": 300
+    },
+    {
+     "src": "previews/snow-960.webp",
+     "width": 960,
+     "height": 600
+    },
+    {
+     "src": "previews/snow-1600.webp",
+     "width": 1600,
+     "height": 1000
+    },
+    {
+     "src": "previews/snow-2560.webp",
+     "width": 2560,
+     "height": 1600
+    }
+   ],
+   "order": 116
+  },
+  {
+   "id": "solar-gradients",
+   "file": "Solar Gradients.heic",
+   "title": "Solar Gradients",
+   "collection": "bundled",
+   "group": "Dynamic",
+   "version": null,
+   "year": null,
+   "category": "abstract",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "HEIC",
+   "bytes": 80850306,
+   "dynamic": true,
+   "color": "#0c1442",
+   "previews": [
+    {
+     "src": "previews/solar-gradients-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/solar-gradients-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/solar-gradients-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/solar-gradients-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 117
+  },
+  {
+   "id": "wave",
+   "file": "Wave.jpg",
+   "title": "Wave",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 5120,
+   "height": 2880,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 9353945,
+   "dynamic": false,
+   "color": "#347883",
+   "previews": [
+    {
+     "src": "previews/wave-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/wave-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/wave-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/wave-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 118
+  },
+  {
+   "id": "yosemite",
+   "file": "Yosemite.jpg",
+   "title": "Yosemite",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5418,
+   "height": 3048,
+   "aspect": 1.7776,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 11914786,
+   "dynamic": false,
+   "color": "#947c75",
+   "previews": [
+    {
+     "src": "previews/yosemite-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/yosemite-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/yosemite-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/yosemite-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 119
+  },
+  {
+   "id": "yosemite-2",
+   "file": "Yosemite 2.jpg",
+   "title": "Yosemite 2",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5013,
+   "height": 2820,
+   "aspect": 1.7777,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 9993401,
+   "dynamic": false,
+   "color": "#807365",
+   "previews": [
+    {
+     "src": "previews/yosemite-2-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/yosemite-2-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/yosemite-2-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/yosemite-2-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 120
+  },
+  {
+   "id": "yosemite-3",
+   "file": "Yosemite 3.jpg",
+   "title": "Yosemite 3",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 5932,
+   "height": 3337,
+   "aspect": 1.7776,
+   "aspectLabel": "16:9",
+   "resolution": "6K",
+   "format": "JPEG",
+   "bytes": 12361649,
+   "dynamic": false,
+   "color": "#767d7d",
+   "previews": [
+    {
+     "src": "previews/yosemite-3-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/yosemite-3-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/yosemite-3-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/yosemite-3-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 121
+  },
+  {
+   "id": "yosemite-4",
+   "file": "Yosemite 4.jpg",
+   "title": "Yosemite 4",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "light",
+   "toneSource": "measured",
+   "width": 4832,
+   "height": 2718,
+   "aspect": 1.7778,
+   "aspectLabel": "16:9",
+   "resolution": "5K",
+   "format": "JPEG",
+   "bytes": 10539824,
+   "dynamic": false,
+   "color": "#9a93ce",
+   "previews": [
+    {
+     "src": "previews/yosemite-4-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/yosemite-4-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/yosemite-4-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/yosemite-4-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 122
+  },
+  {
+   "id": "yosemite-5",
+   "file": "Yosemite 5.jpg",
+   "title": "Yosemite 5",
+   "collection": "bundled",
+   "group": "Landscapes",
+   "version": null,
+   "year": null,
+   "category": "nature",
+   "appearance": null,
+   "tone": "dark",
+   "toneSource": "measured",
+   "width": 4166,
+   "height": 2343,
+   "aspect": 1.7781,
+   "aspectLabel": "16:9",
+   "resolution": "4K",
+   "format": "JPEG",
+   "bytes": 4617954,
+   "dynamic": false,
+   "color": "#776071",
+   "previews": [
+    {
+     "src": "previews/yosemite-5-480.webp",
+     "width": 480,
+     "height": 270
+    },
+    {
+     "src": "previews/yosemite-5-960.webp",
+     "width": 960,
+     "height": 540
+    },
+    {
+     "src": "previews/yosemite-5-1600.webp",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "src": "previews/yosemite-5-2560.webp",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "order": 123
+  }
+ ]
+}

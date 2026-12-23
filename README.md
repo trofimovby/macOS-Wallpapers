@@ -1,285 +1,108 @@
-# macOS Wallpapers Collection
+# macOS Wallpapers
 
-A curated collection of **124 macOS wallpapers** spanning every major release — from Mac OS X Cheetah (2001) to macOS Tahoe (2025), plus Apple's bundled desktop pictures. All in the highest available resolution (5K / 6K).
+A fast, minimalist web gallery of **124 original macOS wallpapers** — spanning every major release from Mac OS X Cheetah (2001) to macOS Tahoe (2025), plus Apple's bundled desktop pictures — all browsable on a single page with one-click full-resolution downloads.
 
-Feel free to download and use any of these as your desktop wallpaper!
+**Live gallery:** https://trofimovby.github.io/macOS-Wallpapers/
 
----
+![macOS Wallpapers gallery preview](docs/preview.png)
 
-## Default Wallpapers by macOS Version
+## Features
 
-### macOS Tahoe (26)
-| Wallpaper | File |
-|---|---|
-| Tahoe Light | `26-Tahoe-Light-6K.png` |
-| Tahoe Dark | `26-Tahoe-Dark-6K.png` |
-| Tahoe Beach Dawn | `26-Tahoe-Beach-Dawn.png` |
-| Tahoe Beach Day | `26-Tahoe-Beach-Day.png` |
-| Tahoe Beach Dusk | `26-Tahoe-Beach-Dusk.png` |
-| Tahoe Beach Night | `26-Tahoe-Beach-Night.png` |
+- **Single-page gallery** — all 124 wallpapers are visible immediately on load, sorted newest first, with no hero banners or interstitial screens.
+- **Responsive Liquid Glass UI** — adapts from 5-column widescreen displays down to mobile, with Light, Dark, and System themes.
+- **Instant search, filtering, and sorting** — filter by macOS version, release year, resolution, aspect ratio, appearance (light/dark), category, collection, or favorites; sort by newest, oldest, resolution, or name.
+- **Fullscreen Lightbox** — high-resolution preview with zoom and pan, keyboard navigation (`←`, `→`, `Esc`, `+`, `-`, `0`, `F`, `D`), original HD view, and exact scroll-position preservation on close.
+- **One-click original downloads** — downloads the unmodified 5K/6K original file directly with progress feedback, without leaving the gallery.
+- **Local favorites** — bookmark wallpapers with `localStorage`, no account required.
+- **Performance-first** — pre-rendered static HTML, responsive WebP thumbnails (`480`, `960`, `1600`, `2560 px`), lazy loading, and a **6 KB gzip** client script.
 
-### macOS Sequoia (15)
-| Wallpaper | File |
-|---|---|
-| Sequoia Light | `15-Sequoia-Light-6K.jpg` |
-| Sequoia Dark | `15-Sequoia-Dark-6K.jpg` |
-| Sequoia Sunrise | `15-Sequoia-Sunrise.png` |
+## Tech Stack
 
-### macOS Sonoma (14)
-| Wallpaper | File |
-|---|---|
-| Sonoma Light | `14-Sonoma-Light.jpg` |
-| Sonoma Dark | `14-Sonoma-Dark.jpg` |
-| Sonoma Horizon | `14-Sonoma-Horizon.png` |
+- **Site:** Astro 7 (SSG), TypeScript (`strictest`), Tailwind CSS 4, vanilla client TypeScript
+- **Image pipeline:** Python 3.11+, Pillow, `pillow-heif` (for `.heic` dynamic wallpapers)
+- **Quality & testing:** ESLint, Prettier, Vitest, pytest, Playwright, `@axe-core/playwright`
+- **CI/CD & hosting:** GitHub Actions + GitHub Pages (originals served via `raw.githubusercontent.com`)
 
-### macOS Ventura (13)
-| Wallpaper | File |
-|---|---|
-| Ventura Light | `13-Ventura-Light.jpg` |
-| Ventura Dark | `13-Ventura-Dark.jpg` |
+## Local Development
 
-### macOS Monterey (12)
-| Wallpaper | File |
-|---|---|
-| Monterey Light | `12-Light.jpg` |
-| Monterey Dark | `12-Dark.jpg` |
+### Prerequisites
 
-### macOS Big Sur (11)
-| Wallpaper | File |
-|---|---|
-| Big Sur Color Day | `11-0-Color-Day.jpg` |
-| Big Sur Color Night | `11-0-Big-Sur-Color-Night.jpg` |
-| Big Sur Day | `11-0-Day.jpg` |
-| Big Sur Night | `11-0-Night.jpg` |
+- **Node.js 24 LTS** (see [`.nvmrc`](.nvmrc), `>=24.16.0`)
+- **Python 3.11+**
 
-### macOS Catalina (10.15)
-| Wallpaper | File |
-|---|---|
-| Catalina Day | `10-15-Day.jpg` |
-| Catalina Night | `10-15-Night.jpg` |
+### Setup and Run
 
-### macOS Mojave (10.14)
-| Wallpaper | File |
-|---|---|
-| Mojave Day (5K) | `10-14-Day.jpg` |
-| Mojave Night (5K) | `10-14-Night.jpg` |
-| Mojave Day (6K) | `10-14-Day-6k.jpg` |
-| Mojave Night (6K) | `10-14-Night-6k.jpg` |
+```bash
+# 1. Create a Python virtual environment and install image pipeline dependencies
+python3 -m venv .venv
+.venv/bin/pip install -r scripts/requirements.txt
 
-### macOS High Sierra (10.13)
-| Wallpaper | File |
-|---|---|
-| High Sierra (5K) | `10-13.jpg` |
-| High Sierra (6K) | `10-13-6k.jpg` |
+# 2. Generate catalog.json and responsive WebP previews (incremental)
+.venv/bin/python scripts/build_catalog.py
 
-### macOS Sierra (10.12)
-| Wallpaper | File |
-|---|---|
-| Sierra (5K) | `10-12.jpg` |
-| Sierra (6K) | `10-12-6k.jpg` |
+# 3. Install web dependencies and start the dev server
+cd web
+nvm use
+npm ci
+npm run dev
+```
 
-### OS X El Capitan (10.11)
-| Wallpaper | File |
-|---|---|
-| El Capitan (5K) | `10-11.jpg` |
-| El Capitan (6K) | `10-11-6k.jpg` |
+Open **http://localhost:4321/macOS-Wallpapers/**.
 
-### OS X Yosemite (10.10)
-| Wallpaper | File |
-|---|---|
-| Yosemite (5K) | `10-10.jpg` |
-| Yosemite (6K) | `10-10-6k.jpg` |
+In development mode, original wallpapers are served directly from the repository root via a local Vite middleware (`/__originals/`), so downloads work offline.
 
-### OS X Mavericks (10.9)
-| Wallpaper | File |
-|---|---|
-| Mavericks (5K) | `10-9.jpg` |
-| Mavericks (6K) | `10-9-6k.jpg` |
+### Quality Checks
 
-### OS X Mountain Lion (10.8)
-| Wallpaper | File |
-|---|---|
-| Mountain Lion (5K) | `10-8.jpg` |
-| Mountain Lion (6K) | `10-8-6k.jpg` |
+```bash
+# Python tests (from repo root)
+.venv/bin/pytest -v
 
-### OS X Lion (10.7)
-| Wallpaper | File |
-|---|---|
-| Lion (5K) | `10-7.png` |
-| Lion (6K) | `10-7-6k.jpg` |
+# Web checks (from web/)
+npm run lint
+npx tsc --noEmit
+npm run check
+npm run test
+npm run build
+npm run size
+npm run test:e2e
+```
 
-### Mac OS X Snow Leopard (10.6)
-| Wallpaper | File |
-|---|---|
-| Snow Leopard (5K) | `10-6.png` |
-| Snow Leopard (6K) | `10-6-6k.jpg` |
-| Snow Leopard Server (5K) | `10-6-Server.jpg` |
-| Snow Leopard Server (6K) | `10-6-Server-6k.jpg` |
+## Adding New Wallpapers
 
-### Mac OS X Leopard (10.5)
-| Wallpaper | File |
-|---|---|
-| Leopard (5K) | `10-5.png` |
-| Leopard (6K) | `10-5-6k.jpg` |
-| Leopard Server (5K) | `10-5-Server.jpg` |
-| Leopard Server (6K) | `10-5-Server-6k.jpg` |
+1. Place the original image file (`.jpg`, `.png`, or `.heic`) in the repository root without modifying existing files.
+2. If it belongs to a new macOS release or bundled group, add its metadata in [`scripts/metadata.json`](scripts/metadata.json).
+3. Regenerate the catalog and WebP previews:
+   ```bash
+   .venv/bin/python scripts/build_catalog.py
+   ```
+4. Verify locally (`npm run build && npm run test:e2e`) and open a Pull Request.
 
-### Mac OS X Tiger (10.4)
-| Wallpaper | File |
-|---|---|
-| Tiger (5K) | `10-4.png` |
-| Tiger (6K) | `10-4-6k.jpg` |
+See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) and [`CONTRIBUTING.md`](CONTRIBUTING.md) for details.
 
-### Mac OS X Panther (10.3)
-| Wallpaper | File |
-|---|---|
-| Panther (5K) | `10-3.png` |
-| Panther (6K) | `10-3-6k.jpg` |
+## CI/CD and Publishing
 
-### Mac OS X Jaguar (10.2)
-| Wallpaper | File |
-|---|---|
-| Jaguar (5K) | `10-2.png` |
-| Jaguar (6K) | `10-2-6k.jpg` |
+Two GitHub Actions workflows automate verification and deployment:
 
-### Mac OS X Cheetah & Puma (10.0 / 10.1)
-| Wallpaper | File |
-|---|---|
-| Cheetah & Puma (5K) | `10-0_10.1.png` |
-| Cheetah & Puma (6K) | `10-0_10-1-6k.jpg` |
+- **[`.github/workflows/ci.yml`](.github/workflows/ci.yml)** — runs on Pull Requests to `main`: Python tests, incremental preview generation (cached), ESLint/Prettier, TypeScript, `astro check`, Vitest, production build + artifact size check, and Playwright E2E + WCAG accessibility tests.
+- **[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)** — runs on pushes to `main` (and manual `workflow_dispatch`): executes the full verification pipeline, builds `web/dist` (~48 MB of WebP previews and static HTML — originals are never duplicated into the Pages artifact), and deploys via official GitHub Pages Actions.
 
----
+### Enabling GitHub Pages
 
-## Bundled Desktop Pictures
+1. Push the repository to GitHub (`main` branch).
+2. Go to **Settings → Pages → Build and deployment**.
+3. Set **Source** to **GitHub Actions**.
+4. Push to `main` or trigger **Deploy to GitHub Pages** manually from the **Actions** tab.
 
-Extra wallpapers that ship with macOS, organized by category.
+## Attribution & Copyright
 
-### Abstract
-| File |
-|---|
-| `Abstract.jpg` |
-| `Abstract 1.jpg` |
-| `Abstract 2.jpg` |
-| `Abstract 3.jpg` |
-| `Abstract 4.jpg` |
-| `Abstract Shapes.jpg` |
-| `Abstract Shapes 2.jpg` |
+- **Original wallpaper collection:** [LAYTAT/macOS-Wallpapers](https://github.com/LAYTAT/macOS-Wallpapers)
+- **Default 5K/6K wallpapers sourced from:** [512 Pixels](https://512pixels.net/projects/default-mac-wallpapers-in-5k/)
+- **Bundled desktop pictures:** extracted from macOS in original quality.
 
-### Chroma
-| File |
-|---|
-| `Chroma 1.jpg` |
-| `Chroma 2.jpg` |
+### Apple Copyright Notice
 
-### Color Burst
-| File |
-|---|
-| `Color Burst 1.jpg` |
-| `Color Burst 2.jpg` |
-| `Color Burst 3.jpg` |
+All wallpaper images are the copyrighted property of **Apple Inc.** Mac and macOS are trademarks of Apple Inc. This project is an unofficial fan archive and is not affiliated with, endorsed by, or sponsored by Apple Inc. No license to Apple's images is granted or implied; they are provided for personal, non-commercial archival and desktop use only.
 
-### Desert
-| File |
-|---|
-| `Desert.jpg` |
-| `Desert 1.jpg` |
-| `Desert 2.jpg` |
-| `Desert 3.jpg` |
-| `Desert 4.jpg` |
-| `Desert 5.jpg` |
-| `Desert 6.jpg` |
-| `Desert 7.jpg` |
+### Software License
 
-### Flowers
-| File |
-|---|
-| `Flower 1.jpg` |
-| `Flower 2.jpg` |
-| `Flower 3.jpg` |
-| `Flower 4.jpg` |
-| `Flower 5.jpg` |
-| `Flower 6.jpg` |
-| `Flower 7.jpg` |
-| `Flower 8.jpg` |
-| `Flower 9.jpg` |
-| `Flower 10.jpg` |
-| `Foxtail Barley.jpg` |
-| `Poppies.jpg` |
-
-### Landscapes
-| File |
-|---|
-| `Antelope Canyon.jpg` |
-| `Bahamas Aerial.jpg` |
-| `Blue Pond.jpg` |
-| `Death Valley.jpg` |
-| `El Capitan.jpg` |
-| `El Capitan 2.jpg` |
-| `Floating Ice.jpg` |
-| `Foggy Forest.jpg` |
-| `High Sierra.jpg` |
-| `Lake.jpg` |
-| `Milky Way.jpg` |
-| `Mountain Range.jpg` |
-| `Rice Paddy.jpg` |
-| `Rolling Waves.jpg` |
-| `Sierra.jpg` |
-| `Sierra 2.jpg` |
-| `Snow.jpg` |
-| `Wave.jpg` |
-| `Yosemite.jpg` |
-| `Yosemite 2.jpg` |
-| `Yosemite 3.jpg` |
-| `Yosemite 4.jpg` |
-| `Yosemite 5.jpg` |
-
-### Reflections
-| File |
-|---|
-| `Reflection 1.jpg` |
-| `Reflection 2.jpg` |
-| `Reflection 3.jpg` |
-| `Reflection 4.jpg` |
-
-### Space
-| File |
-|---|
-| `Earth and Moon.jpg` |
-| `Earth Horizon.jpg` |
-
-### Animals
-| File |
-|---|
-| `Elephant.jpg` |
-| `Lion.jpg` |
-
-### Other
-| File |
-|---|
-| `Ink Cloud.jpg` |
-| `Mojave Day.jpg` |
-| `Mojave Night.jpg` |
-
-### Dynamic Wallpapers
-| File | Description |
-|---|---|
-| `Appearance.heic` | Shifts between light and dark automatically |
-| `Solar Gradients.heic` | Changes color with the time of day |
-
----
-
-## Contributing
-
-Have a macOS wallpaper that's missing from this collection? **Pull requests are welcome!** Submit a PR with the wallpaper file and update this README accordingly.
-
----
-
-## Credits
-
-- Default wallpapers (5K/6K) sourced from [512 Pixels](https://512pixels.net/projects/default-mac-wallpapers-in-5k/)
-- Bundled desktop pictures extracted from macOS (original Apple quality)
-- All wallpapers are property of Apple Inc.
-
-## License
-
-All images are copyrighted by Apple Inc. This repository is provided for personal use and archival purposes only.
+The gallery web application, build scripts, and documentation (`web/`, `scripts/`, `docs/`, `.github/`) are licensed under the **MIT License** — see [`LICENSE`](LICENSE). This license explicitly excludes all wallpaper image assets.

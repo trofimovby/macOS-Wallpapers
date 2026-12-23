@@ -1,0 +1,102 @@
+---
+import Icon from './Icon.astro';
+---
+
+<dialog id="lightbox" class="lightbox" aria-labelledby="lb-title">
+  <div class="lb-stage" id="lb-stage">
+    <img id="lb-img" class="lb-img" alt="" draggable="false" decoding="async" />
+    <div class="lb-loading" id="lb-loading" hidden>
+      <span class="spinner" aria-hidden="true"></span>
+      <span id="lb-loading-text">Loading original…</span>
+    </div>
+  </div>
+
+  <div class="lb-bar glass-dark">
+    <div class="lb-info">
+      <h2 id="lb-title" class="lb-title"></h2>
+      <p id="lb-meta" class="lb-meta tnum"></p>
+    </div>
+    <div class="lb-actions">
+      <button
+        type="button"
+        class="lb-btn"
+        data-lb="zoom-out"
+        aria-label="Zoom out"
+        title="Zoom out (−)"
+      >
+        <Icon name="zoomOut" />
+      </button>
+      <button
+        type="button"
+        class="lb-btn"
+        data-lb="zoom-in"
+        aria-label="Zoom in"
+        title="Zoom in (+)"
+      >
+        <Icon name="zoomIn" />
+      </button>
+      <button
+        type="button"
+        class="lb-btn"
+        data-lb="original"
+        aria-pressed="false"
+        aria-label="View original quality"
+        title="View original quality"
+      >
+        <Icon name="hd" />
+      </button>
+      <span class="lb-divider" aria-hidden="true"></span>
+      <button
+        type="button"
+        class="lb-btn fav-btn"
+        data-lb="fav"
+        aria-pressed="false"
+        aria-label="Add to favorites"
+        title="Favorite (F)"
+      >
+        <Icon name="heart" />
+      </button>
+      <a
+        class="lb-btn lb-download dl-btn"
+        data-lb="download"
+        href="#"
+        download
+        aria-label="Download original"
+        title="Download original (D)"
+      >
+        <svg class="progress-ring" viewBox="0 0 36 36" aria-hidden="true">
+          <circle cx="18" cy="18" r="16" pathLength="100"></circle>
+        </svg>
+        <Icon name="download" />
+        <span class="lb-download-label">Download</span>
+      </a>
+      <button
+        type="button"
+        class="lb-btn"
+        data-lb="close"
+        aria-label="Close preview"
+        title="Close (Esc)"
+      >
+        <Icon name="close" />
+      </button>
+    </div>
+  </div>
+
+  <button
+    type="button"
+    class="lb-nav lb-prev glass-dark"
+    data-lb="prev"
+    aria-label="Previous wallpaper"
+  >
+    <Icon name="left" size={22} />
+  </button>
+  <button
+    type="button"
+    class="lb-nav lb-next glass-dark"
+    data-lb="next"
+    aria-label="Next wallpaper"
+  >
+    <Icon name="right" size={22} />
+  </button>
+  <p class="lb-counter glass-dark tnum" id="lb-counter" aria-live="polite"></p>
+</dialog>

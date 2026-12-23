@@ -1,0 +1,9 @@
+dist
+.astro
+.cache
+node_modules
+public
+playwright-report
+test-results
+src/data/catalog.json
+package-lock.json

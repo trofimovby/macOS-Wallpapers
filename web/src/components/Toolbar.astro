@@ -1,0 +1,88 @@
+---
+import Icon from './Icon.astro';
+import Logo from './Logo.astro';
+import FilterPanel from './FilterPanel.astro';
+import { REPO_URL } from '../lib/site';
+import type { Wallpaper } from '../lib/types';
+
+interface Props {
+  items: Wallpaper[];
+}
+const { items } = Astro.props;
+const home = import.meta.env.BASE_URL;
+---
+
+<header class="toolbar" id="toolbar">
+  <div class="toolbar-inner">
+    <a class="brand" href={home} aria-label="macOS Wallpapers — home">
+      <Logo />
+      <span class="brand-name">macOS Wallpapers</span>
+    </a>
+
+    <div class="toolbar-center">
+      <label class="search">
+        <Icon name="search" size={16} class="search-icon" />
+        <input
+          id="search"
+          type="search"
+          placeholder={`Search ${items.length} wallpapers`}
+          aria-label="Search wallpapers"
+          autocomplete="off"
+          autocapitalize="off"
+          spellcheck="false"
+          enterkeyhint="search"
+        />
+        <kbd class="search-kbd" aria-hidden="true">
+          /
+        </kbd>
+      </label>
+      <button
+        id="filters-toggle"
+        class="tb-btn"
+        type="button"
+        aria-expanded="false"
+        aria-controls="filter-panel"
+      >
+        <Icon name="filters" size={17} />
+        <span class="tb-btn-label">Filters</span>
+        <span class="badge" id="filters-badge" hidden></span>
+      </button>
+    </div>
+
+    <div class="toolbar-end">
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Theme: system">
+        <span class="theme-icon" data-for="system">
+          <Icon name="system" />
+        </span>
+        <span class="theme-icon" data-for="light">
+          <Icon name="sun" />
+        </span>
+        <span class="theme-icon" data-for="dark">
+          <Icon name="moon" />
+        </span>
+      </button>
+      <button
+        id="favorites-toggle"
+        class="icon-btn fav-toggle"
+        type="button"
+        aria-pressed="false"
+        aria-label="Show favorites only"
+        title="Favorites"
+      >
+        <Icon name="heart" />
+        <span class="dot-count" id="favorites-count" hidden></span>
+      </button>
+      <a
+        class="icon-btn"
+        href={REPO_URL}
+        target="_blank"
+        rel="noopener"
+        aria-label="Source on GitHub"
+        title="GitHub"
+      >
+        <Icon name="github" />
+      </a>
+    </div>
+  </div>
+  <FilterPanel items={items} />
+</header>
