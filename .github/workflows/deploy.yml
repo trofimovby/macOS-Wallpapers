@@ -1,0 +1,114 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build and Verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ASTRO_TELEMETRY_DISABLED: '1'
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Configure GitHub Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Install Python dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Run Python unit tests
+        run: pytest -v
+
+      - name: Restore WebP preview cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            web/public/previews
+            web/.cache/previews-manifest.json
+          key: previews-${{ runner.os }}-${{ hashFiles('scripts/build_catalog.py', 'scripts/catalog_lib.py', 'scripts/metadata.json') }}
+          restore-keys: |
+            previews-${{ runner.os }}-
+
+      - name: Generate catalog and WebP previews
+        run: python scripts/build_catalog.py
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Install web dependencies
+        working-directory: web
+        run: npm ci
+
+      - name: Run lint, typecheck, and unit tests
+        working-directory: web
+        run: |
+          npm run lint
+          npx tsc --noEmit
+          npm run check
+          npm run test
+
+      - name: Build static site for GitHub Pages
+        working-directory: web
+        env:
+          SITE_URL: ${{ steps.pages.outputs.origin }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          PUBLIC_ORIGINALS_BASE: https://raw.githubusercontent.com/${{ github.repository }}/main/
+        run: |
+          npm run build
+          npm run size
+          test "$(du -sm dist | cut -f1)" -lt 150
+
+      - name: Install Playwright Chromium
+        working-directory: web
+        run: npx playwright install --with-deps chromium
+
+      - name: Run Playwright E2E and accessibility tests
+        working-directory: web
+        run: npx playwright test --project=chromium
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+
+  deploy:
+    name: Deploy Pages
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
