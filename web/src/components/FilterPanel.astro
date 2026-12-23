@@ -1,0 +1,91 @@
+---
+import { facetOptions, SORT_LABELS, type Facet, type SortKey } from '../lib/filters';
+import type { Wallpaper } from '../lib/types';
+
+interface Props {
+  items: Wallpaper[];
+}
+const { items } = Astro.props;
+
+const sections: { facet: Facet; title: string }[] = [
+  { facet: 'category', title: 'Category' },
+  { facet: 'tone', title: 'Appearance' },
+  { facet: 'version', title: 'macOS version' },
+  { facet: 'year', title: 'Release year' },
+  { facet: 'resolution', title: 'Resolution' },
+  { facet: 'aspect', title: 'Aspect ratio' },
+  { facet: 'collection', title: 'Collection' },
+];
+const sorts = Object.entries(SORT_LABELS) as [SortKey, string][];
+---
+
+<div
+  id="filter-panel"
+  class="filter-panel glass"
+  role="dialog"
+  aria-modal="false"
+  aria-label="Filters and sorting"
+  hidden
+>
+  <div class="fp-scroll">
+    <section class="fp-section">
+      <h3 class="fp-title" id="sort-title">
+        Sort by
+      </h3>
+      <div class="segmented" role="radiogroup" aria-labelledby="sort-title">
+        {sorts.map(([key, label]) => (
+          <button
+            type="button"
+            role="radio"
+            class="seg"
+            data-sort={key}
+            aria-checked={key === 'newest' ? 'true' : 'false'}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+    </section>
+
+    {sections.map(({ facet, title }) => {
+      const options = facetOptions(items, facet);
+      if (options.length < 2) return null;
+      return (
+        <section class="fp-section">
+          <h3 class="fp-title" id={`facet-${facet}`}>
+            {title}
+          </h3>
+          <div class="chips" role="group" aria-labelledby={`facet-${facet}`}>
+            {options.map((o) => (
+              <button
+                type="button"
+                class="chip"
+                data-facet={facet}
+                data-value={o.value}
+                data-label={o.label}
+                aria-pressed="false"
+              >
+                <span>{o.label}</span>
+                <span class="chip-count" data-count>
+                  {o.count}
+                </span>
+              </button>
+            ))}
+          </div>
+        </section>
+      );
+    })}
+    <p class="fp-note">
+      Appearance uses Light/Dark names from Apple where available, otherwise measured image
+      brightness. Bundled pictures have no release version.
+    </p>
+  </div>
+  <div class="fp-footer">
+    <button type="button" class="btn-plain" id="filters-reset">
+      Reset
+    </button>
+    <button type="button" class="btn-primary" id="filters-done">
+      Show <span id="fp-count">{items.length}</span>
+    </button>
+  </div>
+</div>

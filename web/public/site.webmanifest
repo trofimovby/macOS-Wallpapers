@@ -1,0 +1,21 @@
+{
+  "name": "macOS Wallpapers",
+  "short_name": "macOS Wallpapers",
+  "description": "Every original macOS desktop picture in one fast gallery.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fbfbfd",
+  "theme_color": "#0071e3",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

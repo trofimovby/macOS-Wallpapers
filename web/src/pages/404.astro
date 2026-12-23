@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+const home = import.meta.env.BASE_URL;
+---
+
+<Base title="Not found — macOS Wallpapers" description="This page does not exist.">
+  <main class="notfound">
+    <p class="notfound-code">404</p>
+    <p class="notfound-text">This page doesn’t exist.</p>
+    <a class="btn-primary" href={home}>
+      Back to the gallery
+    </a>
+  </main>
+</Base>

@@ -1,0 +1,61 @@
+---
+import Base from '../layouts/Base.astro';
+import Toolbar from '../components/Toolbar.astro';
+import Card from '../components/Card.astro';
+import Lightbox from '../components/Lightbox.astro';
+import Footer from '../components/Footer.astro';
+import { catalog, originalsBase, REPO_URL } from '../lib/site';
+
+const items = catalog.items;
+const originals = originalsBase();
+const versions = items.filter((w) => w.version).map((w) => w.year as number);
+const description = `All ${items.length} original macOS wallpapers in one fast gallery — from Mac OS X Cheetah (${Math.min(...versions)}) to macOS Tahoe (${Math.max(...versions)}). Full 5K and 6K originals, one-click download.`;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ImageGallery',
+  name: 'macOS Wallpapers',
+  description,
+  url: Astro.site ? new URL(import.meta.env.BASE_URL, Astro.site).href : undefined,
+  isBasedOn: REPO_URL,
+  numberOfItems: items.length,
+};
+---
+
+<Base title="macOS Wallpapers — every original Mac desktop picture" description={description}>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(jsonLd)} />
+  <Toolbar items={items} />
+
+  <div class="status" id="status">
+    <p class="status-count" id="result-count" aria-live="polite">
+      {items.length} wallpapers
+    </p>
+    <div class="active-chips" id="active-chips"></div>
+  </div>
+
+  <main id="gallery" class="gallery" data-originals={originals} tabindex="-1">
+    <h1 class="sr-only">macOS Wallpapers</h1>
+    {items.map((w, i) => (
+      <Card w={w} index={i} originals={originals} />
+    ))}
+  </main>
+
+  <div class="empty" id="empty" hidden>
+    <p class="empty-title">No wallpapers found</p>
+    <p class="empty-text" id="empty-text">
+      Try a different search or clear the filters.
+    </p>
+    <button type="button" class="btn-primary" id="empty-reset">
+      Clear filters
+    </button>
+  </div>
+
+  <Footer />
+  <Lightbox />
+  <div class="toast glass" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="application/json" id="catalog-data" set:html={JSON.stringify(items)} />
+  <script>
+    import '../scripts/app';
+  </script>
+</Base>

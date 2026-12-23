@@ -1,0 +1,35 @@
+---
+/** Minimal mark: a squircle with two layered "Liquid Glass" waves. */
+interface Props {
+  size?: number;
+}
+const { size = 26 } = Astro.props;
+---
+
+<svg width={size} height={size} viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="logo-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5ac8fa"></stop>
+      <stop offset=".55" stop-color="#0a84ff"></stop>
+      <stop offset="1" stop-color="#5e2bd8"></stop>
+    </linearGradient>
+    <linearGradient id="logo-wave" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".95"></stop>
+      <stop offset="1" stop-color="#fff" stop-opacity=".35"></stop>
+    </linearGradient>
+  </defs>
+  <path
+    fill="url(#logo-bg)"
+    d="M32 2c17.7 0 30 4.3 30 30S49.7 62 32 62 2 57.7 2 32 14.3 2 32 2Z"
+  ></path>
+  <path
+    fill="url(#logo-wave)"
+    opacity=".55"
+    d="M2 40c12-10 22-12 32-6s19 6 28-2v8c0 16-12 22-30 22S2 56 2 40Z"
+  ></path>
+  <path
+    fill="#fff"
+    opacity=".9"
+    d="M2 46c11-7 21-8 31-3s19 5 29-1c-1 13-12 20-30 20-17 0-29-5-30-16Z"
+  ></path>
+</svg>
