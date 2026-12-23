@@ -1,0 +1,36 @@
+MIT License (Gallery Software Only)
+
+Copyright (c) 2026 Alexander Trofimov
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the gallery web application source code, build scripts, and documentation
+files located in the `web/`, `scripts/`, `docs/`, and `.github/` directories
+(the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software, and to permit persons to whom
+the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+EXCLUSION OF WALLPAPER IMAGE ASSETS
+
+This MIT License applies EXCLUSIVELY to the Software described above. It does
+NOT apply to any wallpaper image files (`*.jpg`, `*.jpeg`, `*.png`, `*.heic`)
+or derivative preview thumbnails in this repository.
+
+All macOS wallpaper images are the copyrighted property of Apple Inc. No
+license, permission, or right to redistribute or commercially use Apple's
+images is granted or implied by this repository. Mac and macOS are trademarks
+of Apple Inc. This project is an unofficial fan archive and is not affiliated
+with, endorsed by, or sponsored by Apple Inc.
