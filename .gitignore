@@ -1,0 +1,23 @@
+# Python virtual environment and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Astro build artifacts and caches
+web/node_modules/
+web/dist/
+web/.astro/
+web/.cache/
+web/public/previews/
+
+# Test reports
+web/playwright-report/
+web/test-results/
+web/coverage/
+
+# OS and IDE files
+.DS_Store
+.idea/
+.vscode/
+*.log
